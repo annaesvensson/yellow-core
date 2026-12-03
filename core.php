@@ -2,7 +2,7 @@
 // Core extension, https://github.com/annaesvensson/yellow-core
 
 class YellowCore {
-    const VERSION = "1.0.8";
+    const VERSION = "1.0.9";
     const RELEASE = "1.0";
     public $content;        // content files
     public $media;          // media files
@@ -57,11 +57,11 @@ class YellowCore {
     
     // Check requirements
     public function checkRequirements() {
-        if (!version_compare(PHP_VERSION, "7.0", ">=")) $this->exitFatalError("Datenstrom Yellow requires PHP 7.0 or higher!");
-        if (!extension_loaded("curl")) $this->exitFatalError("Datenstrom Yellow requires PHP curl extension!");
-        if (!extension_loaded("gd")) $this->exitFatalError("Datenstrom Yellow requires PHP gd extension!");
-        if (!extension_loaded("mbstring")) $this->exitFatalError("Datenstrom Yellow requires PHP mbstring extension!");
-        if (!extension_loaded("zip")) $this->exitFatalError("Datenstrom Yellow requires PHP zip extension!");
+        if (!version_compare(PHP_VERSION, "7.0", ">=")) $this->exitFatalError("Yellow requires PHP 7.0 or higher!");
+        if (!extension_loaded("curl")) $this->exitFatalError("Yellow requires PHP curl extension!");
+        if (!extension_loaded("gd")) $this->exitFatalError("Yellow requires PHP gd extension!");
+        if (!extension_loaded("mbstring")) $this->exitFatalError("Yellow requires PHP mbstring extension!");
+        if (!extension_loaded("zip")) $this->exitFatalError("Yellow requires PHP zip extension!");
         mb_internal_encoding("UTF-8");
     }
     
@@ -166,7 +166,7 @@ class YellowCore {
             $this->toolbox->sendHttpHeader($this->toolbox->getHttpStatusFormatted(500));
             $troubleshooting = PHP_SAPI!="cli" ?
                 "<a href=\"".$this->toolbox->getTroubleshootingUrl()."\">See troubleshooting</a>." : "See ".$this->toolbox->getTroubleshootingUrl();
-            echo "<br />\nDatenstrom Yellow stopped with fatal error. Activate the debug mode for more information. $troubleshooting\n";
+            echo "<br />\nYellow stopped with fatal error. Activate the debug mode for more information. $troubleshooting\n";
         }
     }
     
@@ -287,7 +287,7 @@ class YellowCore {
     
     // Show command help
     public function showCommandHelp($lines) {
-        echo "Datenstrom Yellow is for people who make small websites. https://datenstrom.se/yellow/\n";
+        echo "Yellow is for people who make small websites. https://mayberg.se/yellow\n";
         $lineCounter = 0;
         foreach ($lines as $line) {
             echo(++$lineCounter>1 ? "        " : "Syntax: ")."php yellow.php $line\n";
@@ -2668,7 +2668,7 @@ class YellowToolbox {
     
     // Return troubleshooting URL
     public function getTroubleshootingUrl() {
-        return "https://datenstrom.se/yellow/help/troubleshooting";
+        return "https://github.com/annaesvensson/yellow-install#troubleshooting";
     }
 
     // Detect server URL

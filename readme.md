@@ -1,4 +1,4 @@
-# Core 1.0.8
+# Core 1.0.9
 
 Core functionality of your website. Developed by Anna Svensson.
 

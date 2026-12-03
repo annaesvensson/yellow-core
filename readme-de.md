@@ -1,4 +1,4 @@
-# Core 1.0.8
+# Core 1.0.9
 
 Kernfunktionalität deiner Webseite. Entwickelt von Anna Svensson.
 

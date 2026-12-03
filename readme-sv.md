@@ -1,4 +1,4 @@
-# Core 1.0.8
+# Core 1.0.9
 
 Kärnfunktionalitet på din webbplats. Utvecklad av Anna Svensson.
 
