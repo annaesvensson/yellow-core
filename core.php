@@ -287,7 +287,7 @@ class YellowCore {
     
     // Show command help
     public function showCommandHelp($lines) {
-        echo "Yellow is for people who make small websites. https://mayberg.se/yellow\n";
+        echo "Yellow is for people who make small websites. https://github.com/annaesvensson/yellow\n";
         $lineCounter = 0;
         foreach ($lines as $line) {
             echo(++$lineCounter>1 ? "        " : "Syntax: ")."php yellow.php $line\n";
