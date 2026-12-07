@@ -1,6 +1,6 @@
 # Core 1.0.9
 
-Kernfunktionalität deiner Webseite. Entwickelt von Anna Svensson.
+Kernfunktionalität deiner Webseite. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 
@@ -204,5 +204,3 @@ Die folgenden Einstellungen sind Teil des Aktualisieriungsmechanismus:
 ## Danksagung
 
 Diese Erweiterung enthält Beiträge von David Fehrmann und Mark Seuffert. Danke für die gute Arbeit.
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).

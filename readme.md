@@ -1,6 +1,6 @@
 # Core 1.0.9
 
-Core functionality of your website. Developed by Anna Svensson.
+Core functionality of your website. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
@@ -205,5 +205,3 @@ The following files are part of the update mechanism:
 ## Acknowledgements
 
 This extension includes contributions by David Fehrmann and Mark Seuffert. Thank you for the good work.
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).

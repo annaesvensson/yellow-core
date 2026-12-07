@@ -1,6 +1,6 @@
 # Core 1.0.9
 
-Kärnfunktionalitet på din webbplats. Utvecklad av Anna Svensson.
+Kärnfunktionalitet på din webbplats. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 
@@ -204,5 +204,3 @@ Följande filer är del av uppdateringsmekanismen:
 ## Tack
 
 Detta tillägg innehåller bidrag från David Fehrmann och Mark Seuffert. Tack för ett bra jobb.
-
-Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).
