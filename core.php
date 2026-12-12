@@ -2,7 +2,7 @@
 // Core extension, https://github.com/annaesvensson/yellow-core
 
 class YellowCore {
-    const VERSION = "1.0.9";
+    const VERSION = "1.0.10";
     const RELEASE = "1.0";
     public $content;        // content files
     public $media;          // media files
@@ -26,7 +26,7 @@ class YellowCore {
         $this->page = new YellowPage($this);
         $this->checkRequirements();
         $this->system->setDefault("sitename", "Localhost");
-        $this->system->setDefault("author", "Datenstrom");
+        $this->system->setDefault("author", "Webmaster");
         $this->system->setDefault("email", "webmaster");
         $this->system->setDefault("from", "noreply");
         $this->system->setDefault("language", "en");

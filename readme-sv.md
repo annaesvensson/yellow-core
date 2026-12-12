@@ -1,4 +1,4 @@
-# Core 1.0.9
+# Core 1.0.10
 
 Kärnfunktionalitet på din webbplats. Tillägg för Yellow. Utvecklad av Anna Svensson.
 

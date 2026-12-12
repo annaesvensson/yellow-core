@@ -1,4 +1,4 @@
-# Core 1.0.9
+# Core 1.0.10
 
 Kernfunktionalität deiner Webseite. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 

@@ -1,4 +1,4 @@
-# Core 1.0.9
+# Core 1.0.10
 
 Core functionality of your website. Extension for Yellow. Developed by Anna Svensson.
 
