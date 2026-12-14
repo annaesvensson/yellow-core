@@ -10,25 +10,29 @@ Kärnfunktionalitet på din webbplats. Tillägg för Yellow. Utvecklad av Anna S
 
 ## Hur man redigerar en webbplats på datorn
 
-Du kan redigera din webbplats i textredigeraren. Mappen `content` innehåller webbplatsens [innehållsfilerna](https://datenstrom.se/sv/yellow/help/how-to-change-the-content). Du kan redigera din webbplats här. Mappen `media` innehåller webbplatsens [mediefilerna](https://datenstrom.se/sv/yellow/help/how-to-change-the-media). Du kan lagra dina bilder och filer här. Mappen `system` innehåller webbplatsens [systemfilerna](https://datenstrom.se/sv/yellow/help/how-to-change-the-system). Du kan hitta konfigurationsfilar här.
+Du kan redigera din webbplats i textredigeraren. Mappen `content` innehåller webbplatsens innehållsfilerna. Du kan redigera din webbplats här. Mappen `media` innehåller webbplatsens mediefilerna. Du kan lagra dina bilder och filer här. Mappen `system` innehåller webbplatsens systemfilerna. Du kan hitta konfigurationsfilar här.
 
-Högst upp på en sida kan du ändra `Title` och andra [sidinställningar](#inställningar-page). Nedan kan du ändra text och bilder. Om du vill att ett annat namn ska visas i navigeringen, använd `TitleNavigation` med ett kort namn för navigeringen. Textformatering med Markdown stöds. [Läs mer om textformatering](https://datenstrom.se/sv/yellow/help/how-to-change-the-content).
+Högst upp på en sida kan du ändra `Title` och andra [sidinställningar](#inställningar-page). Nedan kan du ändra text och bilder. Om du vill att ett annat namn ska visas i navigeringen, använd `TitleNavigation` med ett kort namn för navigeringen. Textformatering med Markdown stöds. [Läs mer om textformatering](https://github.com/annaesvensson/yellow-markdown/tree/main/readme-sv.md).
 
 ## Hur man anpassar en webbplats
 
-Det första alternativet är att anpassa din webbplats med hjälp av [tillägg](https://datenstrom.se/sv/yellow/extensions/). Det finns tillägg med ytterligare funktioner, språk och teman som du kan installera. Tanken är att en ny installation inkluderar de viktigaste sakerna för en liten webbsida. Du kan installera fler tillägg senare och även göra dina egna tillägg. Detta ger dig möjlighet att anpassa nästan alla aspekter av en webbplats.
+Det första alternativet är att anpassa din webbplats med hjälp av [tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md). Det finns tillägg med ytterligare funktioner, språk och teman som du kan installera. Tanken är att en ny installation inkluderar de viktigaste sakerna för en liten webbsida. Du kan installera fler tillägg senare och även göra dina egna tillägg. Detta ger dig möjlighet att anpassa nästan alla aspekter av en webbplats.
 
 Det andra alternativet är att anpassa din webbplats med hjälp av [systeminställningar](#inställningar-system), till exempel namnet på din webbplats. Systeminställningarna innehåller inställningarna för din webbplats och för alla installerade tillägg. En ny installation kommer automatiskt att ställa in `Sitename`, `Author`, `Email`, `From` och `Language`. Alla systeminställningar lagras i filen `system/extensions/yellow-system.ini`.
 
-Det tredje alternativet är att anpassa din webbplats med hjälp av [HTML och CSS](https://datenstrom.se/sv/yellow/help/how-to-customise-html-and-css). Alla HTML-filer finns i `system/layouts` mappen. Alla CSS-filer finns i `system/themes` mappen. Du kan ändra dessa filer som du vill och även lägga till dina egna filer. Dina ändringar kommer inte att skrivas över när webbplatsen uppdateras.
+Det tredje alternativet är att anpassa din webbplats med hjälp av [HTML och CSS](#hur-man-anpassar-html-och-css). Alla HTML-filer finns i `system/layouts` mappen. Alla CSS-filer finns i `system/themes` mappen. Du kan ändra dessa filer som du vill och även lägga till dina egna filer. Dina ändringar kommer inte att skrivas över när webbplatsen uppdateras.
 
 ## Hur man anpassar en felsida
 
 En felsida visas vid saknade filer och andra fel. Du kan anpassa felsidan för saknade filer genom att redigera filen `content/shared/page-error-404.md`. För en statisk webbplats kan du behöva konfigurera din webbserver för att visa den genererade `404.html`-filen.
 
+## How man anpassar en sidfot
+
+En sidfot kan visas längst ner på alla sidor. Du kan anpassa sidfoten genom att redigera filen `content/shared/footer.md`. Du kan också redigera HTML-filerna i `system/layouts` mappen om du vill anpassa standard HTML-footer.
+
 ## Hur man omdirigerar en sida
 
-Ställ `Redirect` i [sidinställningarna](#inställningar-page) högst upp på en sida. Till exempel `Redirect: /help/how-to-make-a-small-website` eller `Redirect: https://datenstrom.se/sv/`. Sidan omdirigeras till en annan sida eller URL. Du kan fortsätta att redigera sidan i [webbläsaren](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md) och på din dator. 
+Ställ `Redirect` i [sidinställningarna](#inställningar-page) högst upp på en sida. Till exempel `Redirect: /wiki/wiki-example-page` eller `Redirect: https://mayberg.se/yellow-content-management-system`. Sidan omdirigeras till en annan sida eller URL. Du kan fortsätta att redigera sidan i [webbläsaren](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md) och på din dator. 
 
 ## Hur man döljer en sida
 
@@ -36,7 +40,7 @@ Ställ `Status: unlisted` i [sidinställningarna](#inställningar-page) högst u
 
 ## Hur man tar bort en sida
 
-Du kan ta bort [innehållsfilerna](https://datenstrom.se/sv/yellow/help/how-to-change-the-content) manuellt från mappen `content` eller använda [webbläsaren](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md).
+Du kan ta bort innehållsfilerna manuellt från mappen `content` eller använda [webbläsaren](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md).
 
 ## Hur man använder kommandoraden
 
@@ -86,7 +90,7 @@ Innehållsfil med omdirigering:
 
     ---
     Title: Omdirigera sida
-    Redirect: /help/how-to-make-a-small-website
+    Redirect: /wiki/wiki-example-page
     ---
     Den här sidan omdirigeras till en annan sida.
 
@@ -105,6 +109,13 @@ Innehållsfil för felsidan:
     Layout: error
     ---
     Den begärda filen kunde inte hittas. Å nej…
+
+Innehållsfil för sidfoten:
+
+    ---
+    Title: Footer
+    ---
+    Copyright © Webbplats 
 
 Layoutfil för standardsidan:
 
@@ -182,6 +193,7 @@ Layoutfil för standardsidan:
 
 `content/1-home/page.md` = innehållsfil för hemsidan  
 `content/shared/page-error-404.md` = innehållsfil för felsidan  
+`content/shared/footer.md` = innehållsfil för sidfoten  
 `system/layouts/default.html` = layoutfil för standardsidan  
 `system/layouts/error.html` = layoutfil för felsidan  
 `system/layouts/header.html` = layoutfil för standard HTML-header  

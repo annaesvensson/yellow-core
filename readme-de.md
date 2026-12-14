@@ -10,25 +10,29 @@ Kernfunktionalität deiner Webseite. Erweiterung für Yellow. Entwickelt von Ann
 
 ## Wie man eine Webseite auf dem Computer bearbeitet
 
-Du kannst deine Webseite im Texteditor bearbeiten. Das `content`-Verzeichnis enthält die [Inhaltsdateien](https://datenstrom.se/de/yellow/help/how-to-change-the-content) der Webseite. Hier bearbeitet man seine Webseite. Das `media`-Verzeichnis enthält die [Mediendateien](https://datenstrom.se/de/yellow/help/how-to-change-the-media) der Webseite. Hier speichert man seine Bilder und Dateien. Das `system`-Verzeichnis enthält die [Systemdateien](https://datenstrom.se/de/yellow/help/how-to-change-the-system) der Webseite. Hier findet man Konfigurationsdateien.
+Du kannst deine Webseite im Texteditor bearbeiten. Das `content`-Verzeichnis enthält die Inhaltsdateien der Webseite. Hier bearbeitet man seine Webseite. Das `media`-Verzeichnis enthält die Mediendateien der Webseite. Hier speichert man seine Bilder und Dateien. Das `system`-Verzeichnis enthält die Systemdateien der Webseite. Hier findet man Konfigurationsdateien.
 
-Ganz oben auf einer Seite kannst du `Title` und andere [Seiteneinstellungen](#einstellungen-seite) ändern. Darunter kannst du Text und Bilder ändern. Falls du einen anderen Seitentitel in der Navigation anzeigen willst, benutze `TitleNavigation` mit einem kurzen Titel für die Navigation. Textformatierung mit Markdown wird unterstützt. [Weitere Informationen zu Textformatierung](https://datenstrom.se/de/yellow/help/how-to-change-the-content).
+Ganz oben auf einer Seite kannst du `Title` und andere [Seiteneinstellungen](#einstellungen-seite) ändern. Darunter kannst du Text und Bilder ändern. Falls du einen anderen Seitentitel in der Navigation anzeigen willst, benutze `TitleNavigation` mit einem kurzen Titel für die Navigation. Textformatierung mit Markdown wird unterstützt. [Weitere Informationen zu Textformatierung](https://github.com/annaesvensson/yellow-markdown/tree/main/readme-de.md).
 
 ## Wie man eine Webseite anpasst
 
-Die erste Möglichkeit besteht darin, deine Webseite mithilfe von [Erweiterungen](https://datenstrom.se/de/yellow/extensions/) anzupassen. Es gibt Erweiterungen mit zusätzlichen Funktionen, Sprachen und Themes die du installieren kannst. Die Idee dahinter ist, dass eine Neuinstallation die wichtigsten Dinge für eine kleine Webseite mitbringt. Du kannst später weitere Erweiterungen installieren und auch deine eigenen Erweiterungen erstellen. Das gibt dir die Möglichkeit nahezu jeden Aspekt einer Webseite anzupassen.
+Die erste Möglichkeit besteht darin, deine Webseite mithilfe von [Erweiterungen](https://github.com/annaesvensson/yellow-update/tree/main/readme-de.md) anzupassen. Es gibt Erweiterungen mit zusätzlichen Funktionen, Sprachen und Themes die du installieren kannst. Die Idee dahinter ist, dass eine Neuinstallation die wichtigsten Dinge für eine kleine Webseite mitbringt. Du kannst später weitere Erweiterungen installieren und auch deine eigenen Erweiterungen erstellen. Das gibt dir die Möglichkeit nahezu jeden Aspekt einer Webseite anzupassen.
 
 Die zweite Möglichkeit besteht darin, deine Webseite mithilfe von [Systemeinstellungen](#einstellungen-system) anpassen, beispielsweise den Namen deiner Webseite. Die Systemeinstellungen enthalten die Einstellungen der Webseite und aller installierten Erweiterungen. Bei einer Neuinstallation werden `Sitename`, `Author`, `Email`, `From` und `Language` automatisch festgelegt. Alle Systemeinstellungen werden in der Datei `system/extensions/yellow-system.ini` gespeichert.
 
-Die dritte Möglichkeit besteht darin, deine Webseite mithilfe von [HTML und CSS](https://datenstrom.se/de/yellow/help/how-to-customise-html-and-css) anzupassen. Alle HTML-Dateien befinden sich im `system/layouts`-Verzeichnis. Alle CSS-Dateien befinden sich im `system/themes`-Verzeichnis. Du kannst diese Dateien beliebig ändern und auch deine eigenen Dateien hinzufügen. Deine Änderungen werden bei der Aktualisierung der Webseite nicht überschrieben.
+Die dritte Möglichkeit besteht darin, deine Webseite mithilfe von [HTML und CSS](#wie-man-html-und-css-anpasst) anzupassen. Alle HTML-Dateien befinden sich im `system/layouts`-Verzeichnis. Alle CSS-Dateien befinden sich im `system/themes`-Verzeichnis. Du kannst diese Dateien beliebig ändern und auch deine eigenen Dateien hinzufügen. Deine Änderungen werden bei der Aktualisierung der Webseite nicht überschrieben.
 
 ## Wie man eine Fehlerseite anpasst
 
 Bei fehlenden Dateien und anderen Fehlern wird eine Fehlerseite angezeigt. Du kannst die Fehlerseite für fehlende Dateien anpassen indem du die Datei `content/shared/page-error-404.md` bearbeitest. Bei einer statischen Webseite musst du eventuell deinen Webserver so konfigurieren dass er die erzeugte `404.html`-Datei anzeigt.
 
+## Wie man eine Fußzeile anpasst
+
+Eine Fußzeile kann am unteren Rand aller Seiten angezeigt werden. Du kannst die Fußzeile anpassen indem du die Datei `content/shared/footer.md` bearbeitest. Du kannst auch die HTML-Dateien im `system/layouts`-Verzeichnis bearbeiten, wenn du den Standard-HTML-Footer anpassen möchtest.
+
 ## Wie man eine Seite weiterleitet
 
-Ganz oben auf einer Seite kannst du `Redirect` in den [Seiteneinstellungen](#einstellungen-seite) festlegen. Beispielsweise `Redirect: /help/how-to-make-a-small-website` oder `Redirect: https://datenstrom.se/de/`. Die Seite wird dann zu einer anderen Seite oder URL weitergeleitet. Du kannst die Seite weiterhin im [Webbrowser](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md) und auf deinem Computer bearbeiten.
+Ganz oben auf einer Seite kannst du `Redirect` in den [Seiteneinstellungen](#einstellungen-seite) festlegen. Beispielsweise `Redirect: /wiki/wiki-example-page` oder `Redirect: https://mayberg.se/yellow-content-management-system`. Die Seite wird dann zu einer anderen Seite oder URL weitergeleitet. Du kannst die Seite weiterhin im [Webbrowser](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md) und auf deinem Computer bearbeiten.
 
 ## Wie man eine Seite versteckt
 
@@ -36,7 +40,7 @@ Ganz oben auf einer Seite kannst du `Status: unlisted` in den [Seiteneinstellung
 
 ## Wie man eine Seite löscht
 
-Du kannst [Inhaltsdateien](https://datenstrom.se/de/yellow/help/how-to-change-the-content) manuell aus dem `content`-Verzeichnis löschen oder den [Webbrowser](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md) verwenden.
+Du kannst Inhaltsdateien manuell aus dem `content`-Verzeichnis löschen oder den [Webbrowser](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md) verwenden.
 
 ## Wie man die Befehlszeile benutzt
 
@@ -86,7 +90,7 @@ Inhaltsdatei mit Weiterleitung:
 
     ---
     Title: Seite weiterleiten
-    Redirect: /help/how-to-make-a-small-website
+    Redirect: /wiki/wiki-example-page
     ---
     Diese Seite wird zu einer anderen Seite weitergeleitet.
 
@@ -105,6 +109,13 @@ Inhaltsdatei für Fehlerseite:
     Layout: error
     ---
     Die angeforderte Datei wurde nicht gefunden. Oh nein …
+
+Inhaltsdatei für Fußzeile:
+
+    ---
+    Title: Footer
+    ---
+    Copyright © Webseite 
 
 Layoutdatei für Standard-Seite:
 
@@ -182,6 +193,7 @@ Layoutdatei für Standard-Seite:
 
 `content/1-home/page.md` = Inhaltsdatei für die Startseite  
 `content/shared/page-error-404.md` = Inhaltsdatei für Fehlerseite  
+`content/shared/footer.md` = Inhaltsdatei für Fußzeile  
 `system/layouts/default.html` = Layoutdatei für Standard-Seite  
 `system/layouts/error.html` = Layoutdatei für Fehler-Seite  
 `system/layouts/header.html` = Layoutdatei für Standard-HTML-Header  
