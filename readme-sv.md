@@ -61,6 +61,14 @@ Följande kommandon är tillgängliga:
 `php yellow.php update` = Uppdatera tillägg, [kräver update-tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md)  
 `php yellow.php user` = Skapa användarkonton, [kräver edit-tillägg](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md)  
 
+## Hur man använder filsystemet
+
+Du kan lagra innehållsfiler i `content` mappen. Prefix och suffix tas bort från URL:en, så att det ser bättre ut. Till exempel mappen `content/1-home` är tillgänglig på din webbplats som `http://website/`. Mappen `content/9-wiki` är tillgänglig på din webbplats som `http://website/wiki/`. Filen `content/2-wiki/wiki-example.md` är tillgänglig på din webbplats som `http://website/wiki/wiki-example`. Med andra ord det du ser i filsystemet är webbplatsen du får.
+
+Du kan lagra mediefiler i `media` mappen. Mappen `media/downloads` innehåller filer för nedladdning. Mappen `media/images` innehåller bilder. Mappen `media/thumbnails` innehåller miniatyrbilder. Du kan också lägga till fler mappar och organisera filer som du vill. I grund och botten kan alla mediefiler laddas ner från webbplatsen.
+
+Medan flesta mappar är tillgängliga på din webbplats, finns det tre undantag. Mappen `content/1-home` får inte innehålla undermappar. Mappen `content/share` är inte tillgänglig, den får endast inkluderas i andra filer. Mappen `system` är inte tillgänglig, den får endast nås via den virtuella platsen `/assets/``
+
 ## Exempel
 
 Innehållsfil med normal sida:

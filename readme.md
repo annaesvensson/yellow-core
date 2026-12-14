@@ -79,6 +79,14 @@ The following commands are available:
 `php yellow.php update` = Update extensions, [requires update extension](https://github.com/annaesvensson/yellow-update)  
 `php yellow.php user` = Create user accounts, [requires edit extension](https://github.com/annaesvensson/yellow-edit)  
 
+## How to use the file system
+
+You can store content files in your `content` folder. Prefix and suffix are removed from the URL, so that it looks better. For example the folder `content/1-home` is available on your website as `http://website/`. The folder `content/2-wiki` is available on your website as `http://website/wiki/`. The file `content/2-wiki/wiki-example.md` is available on your website as `http://website/wiki/wiki-example`. In other words, what you see in the file system is the website you get.
+
+You can store media files in your `media` folder. The `media/downloads` folder contains files for download. The `media/images` contains images. The `media/thumbnails` folder contains image thumbnails. You can also create additional folders and organise files as you like. Essentially, any media file can be downloaded from the website.
+
+While most folders are available on your website, there are three exceptions. The `content/1-home` folder must not contain subfolders. The `content/shared` folder is not available, it may only be included in other files. The `system` folder is not available, it may only be accessed via the virtual location `/assets/`.
+
 ## Examples
 
 Content file with normal page:

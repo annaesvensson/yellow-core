@@ -61,6 +61,14 @@ Die folgenden Befehle sind verfügbar:
 `php yellow.php update` = Erweiterungen aktualisieren, [erfordert Update-Erweiterung](https://github.com/annaesvensson/yellow-update/tree/main/readme-de.md)  
 `php yellow.php user` = Benutzerkonten erstellen, [erfordert Edit-Erweiterung](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md)  
 
+## Wie das Dateisystem benutzt
+
+Du kannst Inhaltsdateien im `content`-Verzeichnis speichern. Präfixe und Suffixe werden aus der URL entfernt, damit es besser aussieht. Zum Beispiel ist das Verzeichnis `content/1-home` auf deiner Webseite vorhanden als `http://website/`. Das Verzeichnis `content/2-wiki` ist auf deiner Webseite vorhanden als `http://website/wiki/`. Die Datei `content/2-wiki/wiki-example.md` ist auf deiner Webseite vorhanden als` http://website/wiki/wiki-example`. Mit anderen Worten, das was du im Dateisystem siehst ist die Webseite die du bekommt.
+
+Du kannst Mediendateien im `media`-Verzeichnis speichern. Das `media/downloads`-Verzeichnis enthält Dateien zum Herunterladen. Das `media/images-Verzeichnis` enthält Bildern. Das `media/thumbnails`-Verzeichnis enthält Miniaturbilder. Man kann auch weitere Verzeichnisse hinzufügen und Dateien so organisieren wie man will. Im Grunde genommen kann jede Mediendatei von der Webseite heruntergeladen werden.
+
+Während die meisten Verzeichnisse auf deiner Website verfügbar sind, gibt es drei Ausnahmen. Das `content/1-home`-Verzeichnis darf keine Unterverzeichnisse besitzen. Das `content/shared`-Verzeichnis ist nicht verfügbar, es kann nur in andere Dateien eingebunden werden. Das `system`-Verzeichnis ist nicht verfügbar, darauf kann nur über den virtuellen Ort `/assets/` zugegriffen werden.
+
 ## Beispiele
 
 Inhaltsdatei mit normaler Seite:
