@@ -26,13 +26,13 @@ The third option is to customise your website using [HTML and CSS](#how-to-custo
 
 You can customise the appearance of your website with HTML and CSS. All HTML files are stored in your `system/layouts` folder. All CSS files are stored in your `system/themes` folder. You can change these files as you like and also add your own files. Your changes will not be overwritten when the website is updated.
 
-The default layout and theme are defined in the [system settings](#settings-system) in file `system/extensions/yellow-system.ini`. A different layout and theme can be defined in the [page settings](#settings-page) at the top of each page, for example `Theme: stockholm`.
+The default theme is defined in the [system settings](#settings-system) in file `system/extensions/yellow-system.ini`. A different theme can be defined in the [page settings](#settings-page) at the top of each page, for example `Theme: stockholm`.
 
 A website may have HTML, CSS, JavaScript and other files, which are commonly referred to as assets. You can change these files as you like or delete them if you don't need them. Direct access to the `system` folder is not allowed. That's why assets are available via the virtual location `/assets/`. The file formats CSS, GIF, ICO, JS, JPEG, JPG, JSON, MAP, PNG, SCSS, SVG, WEBMANIFEST, WOFF and WOFF2 are supported. For example the CSS file for the Stockholm theme would be file `system/themes/stockholm.css`, available on your website as `http://website/assets/stockholm.css`.
 
 A website usually has a small icon, sometimes called a favicon, which is automatically included in your website. Your web browser displays this icon in bookmarks and the address bar. For example the icon for the Stockholm theme would be file `system/themes/stockholm.png`, available on your website as `http://website/assets/stockholm.png`.
 
-## How to customise a language
+## How to customise languages
 
 You can customise the language of your website with language settings. All language settings are stored in file `system/extensions/yellow-language.ini`. You can change this file as you like and also add your own language settings, for example image captions. Your changes will not be overwritten when the website is updated.
 
