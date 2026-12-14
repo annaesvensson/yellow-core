@@ -8,7 +8,7 @@ Kernfunktionalität deiner Webseite. Erweiterung für Yellow. Entwickelt von Ann
 
 [ZIP-Datei herunterladen](https://github.com/annaesvensson/yellow-core/archive/refs/heads/main.zip) und in dein `system/extensions`-Verzeichnis kopieren. [Weitere Informationen zu Erweiterungen](https://github.com/annaesvensson/yellow-update/tree/main/readme-de.md).
 
-## Wie man eine Webseite auf dem Computer bearbeitet
+## Wie man eine Webseite im Texteditor bearbeitet
 
 Du kannst deine Webseite im Texteditor bearbeiten. Das `content`-Verzeichnis enthält die Inhaltsdateien der Webseite. Hier bearbeitet man seine Webseite. Das `media`-Verzeichnis enthält die Mediendateien der Webseite. Hier speichert man seine Bilder und Dateien. Das `system`-Verzeichnis enthält die Systemdateien der Webseite. Hier findet man Konfigurationsdateien.
 
@@ -32,7 +32,7 @@ Eine Fußzeile kann am unteren Rand aller Seiten angezeigt werden. Du kannst die
 
 ## Wie man eine Seite weiterleitet
 
-Ganz oben auf einer Seite kannst du `Redirect` in den [Seiteneinstellungen](#einstellungen-seite) festlegen. Beispielsweise `Redirect: /wiki/wiki-example-page` oder `Redirect: https://mayberg.se/yellow-content-management-system`. Die Seite wird dann zu einer anderen Seite oder URL weitergeleitet. Du kannst die Seite weiterhin im [Webbrowser](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md) und auf deinem Computer bearbeiten.
+Ganz oben auf einer Seite kannst du `Redirect` in den [Seiteneinstellungen](#einstellungen-seite) festlegen. Beispielsweise `Redirect: /wiki/wiki-example-page` oder `Redirect: https://mayberg.se/yellow-content-management-system`. Die Seite wird dann zu einer anderen Seite oder URL weitergeleitet. Du kannst die Seite weiterhin im [Webbrowser](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md) und Texteditor bearbeiten.
 
 ## Wie man eine Seite versteckt
 

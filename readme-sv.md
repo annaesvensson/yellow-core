@@ -8,9 +8,9 @@ Kärnfunktionalitet på din webbplats. Tillägg för Yellow. Utvecklad av Anna S
 
 [Ladda ner ZIP-filen](https://github.com/annaesvensson/yellow-core/archive/refs/heads/main.zip) och kopiera den till din `system/extensions` mapp. [Läs mer om tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md).
 
-## Hur man redigerar en webbplats på datorn
+## Hur man redigerar en webbplats i en textredigerare
 
-Du kan redigera din webbplats i textredigeraren. Mappen `content` innehåller webbplatsens innehållsfilerna. Du kan redigera din webbplats här. Mappen `media` innehåller webbplatsens mediefilerna. Du kan lagra dina bilder och filer här. Mappen `system` innehåller webbplatsens systemfilerna. Du kan hitta konfigurationsfilar här.
+Du kan redigera din webbplats i en textredigerare. Mappen `content` innehåller webbplatsens innehållsfilerna. Du kan redigera din webbplats här. Mappen `media` innehåller webbplatsens mediefilerna. Du kan lagra dina bilder och filer här. Mappen `system` innehåller webbplatsens systemfilerna. Du kan hitta konfigurationsfilar här.
 
 Högst upp på en sida kan du ändra `Title` och andra [sidinställningar](#inställningar-page). Nedan kan du ändra text och bilder. Om du vill att ett annat namn ska visas i navigeringen, använd `TitleNavigation` med ett kort namn för navigeringen. Textformatering med Markdown stöds. [Läs mer om textformatering](https://github.com/annaesvensson/yellow-markdown/tree/main/readme-sv.md).
 
@@ -32,7 +32,7 @@ En sidfot kan visas längst ner på alla sidor. Du kan anpassa sidfoten genom at
 
 ## Hur man omdirigerar en sida
 
-Ställ `Redirect` i [sidinställningarna](#inställningar-page) högst upp på en sida. Till exempel `Redirect: /wiki/wiki-example-page` eller `Redirect: https://mayberg.se/yellow-content-management-system`. Sidan omdirigeras till en annan sida eller URL. Du kan fortsätta att redigera sidan i [webbläsaren](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md) och på din dator. 
+Ställ `Redirect` i [sidinställningarna](#inställningar-page) högst upp på en sida. Till exempel `Redirect: /wiki/wiki-example-page` eller `Redirect: https://mayberg.se/yellow-content-management-system`. Sidan omdirigeras till en annan sida eller URL. Du kan fortsätta att redigera sidan i [webbläsaren](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md) och textredigeraren. 
 
 ## Hur man döljer en sida
 

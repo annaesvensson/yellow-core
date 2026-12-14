@@ -8,7 +8,7 @@ Core functionality of your website. Extension for Yellow. Developed by Anna Sven
 
 [Download ZIP file](https://github.com/annaesvensson/yellow-core/archive/refs/heads/main.zip) and copy it into your `system/extensions` folder. [Learn more about extensions](https://github.com/annaesvensson/yellow-update).
 
-## How to edit a website on your computer
+## How to edit a website in a text editor
 
 You can edit your website in a text editor. The `content` folder contains the content files of the website. You can edit your website here. The `media` folder contains the media files of the website. You can store your images and files here. The `system` folder contains the system files of the website. You can find configuration files here.
 
@@ -50,7 +50,7 @@ A page footer can be displayed at the bottom of every page. You can customise th
 
 ## How to redirect a page
 
-Set `Redirect` in the [page settings](#settings-page) at the top of a page. For example `Redirect: /wiki/wiki-example-page` or `Redirect: https://mayberg.se/yellow-content-management-system`. The page will be redirected to another page or URL. You can continue to edit the page in the [web browser](https://github.com/annaesvensson/yellow-edit) and on your computer.
+Set `Redirect` in the [page settings](#settings-page) at the top of a page. For example `Redirect: /wiki/wiki-example-page` or `Redirect: https://mayberg.se/yellow-content-management-system`. The page will be redirected to another page or URL. You can continue to edit the page in the [web browser](https://github.com/annaesvensson/yellow-edit) and text editor.
 
 ## How to hide a page
 
