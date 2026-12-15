@@ -10,7 +10,7 @@ Kernfunktionalität deiner Webseite. Erweiterung für Yellow. Entwickelt von Ann
 
 ## Wie man eine Webseite im Texteditor bearbeitet
 
-Du kannst deine Webseite im Texteditor bearbeiten. Das `content`-Verzeichnis enthält die Inhaltsdateien der Webseite. Hier bearbeitet man seine Webseite. Das `media`-Verzeichnis enthält die Mediendateien der Webseite. Hier speichert man seine Bilder und Dateien. Das `system`-Verzeichnis enthält die Systemdateien der Webseite. Hier konfiguriert man Einstellungen.
+Du kannst deine Webseite im Texteditor bearbeiten. Das `content`-Verzeichnis enthält die Inhaltsdateien der Webseite. Hier bearbeitet man seine Webseite. Das `media`-Verzeichnis enthält die Mediendateien der Webseite. Hier speichert man seine Bilder und Dateien. Das `system`-Verzeichnis enthält die Systemdateien der Webseite. Hier konfiguriert man die [Systemeinstellungen](#einstellungen-system).
 
 Ganz oben auf einer Seite kannst du `Title` und andere [Seiteneinstellungen](#einstellungen-seite) ändern. Darunter kannst du Text und Bilder ändern. Falls du einen anderen Seitentitel in der Navigation anzeigen willst, benutze `TitleNavigation` mit einem kurzen Titel für die Navigation. Textformatierung mit Markdown wird unterstützt. [Weitere Informationen zu Textformatierung](https://github.com/annaesvensson/yellow-markdown/tree/main/readme-de.md).
 
@@ -28,7 +28,7 @@ Du kannst die Sprache deiner Webseite mit Spracheinstellungen anpassen. Alle Spr
 
 Die Standardsprache wird in den [Systemeinstellungen](#einstellungen-system) in der Datei `system/extensions/yellow-system.ini` festgelegt. Eine andere Sprache lässt sich in den [Seiteneinstellungen](#einstellungen-seite) ganz oben auf jeder Seite festlegen, zum Beispiel `Language: de`.
 
-Falls du mehrere Sprachen auf deiner Webseite benötigst, aktiviere den Mehrsprachen-Modus. Öffne die Datei `system/extensions/yellow-system.ini` und ändere `CoreMultiLanguageMode: 1`. Erstelle dann für jede Sprache ein neues Inhaltsverzeichnis und verschiebe die vorhandenen Inhaltsverzeichnisse hinein. Zum Beispiel `content/1-en/1-home`, `content/2-de/1-home` und `content/3-sv/1-home`. Du kannst außerdem ein zusätzliches Verzeichnis `content/default/` erstellen, das leer ist, dann erhältst du eine Startseite die automatisch die Sprache des Besuchers erkennt.
+Falls du eine mehrsprachige Webseite hast, aktiviere den Mehrsprachen-Modus. Öffne die Datei `system/extensions/yellow-system.ini` und ändere `CoreMultiLanguageMode: 1`. Erstelle für jede Sprache ein neues Inhaltsverzeichnis und verschiebe die vorhandenen Inhaltsverzeichnisse hinein. Zum Beispiel `content/1-en/1-home`, `content/2-de/1-home` und `content/3-sv/1-home`. Du kannst außerdem ein zusätzliches Verzeichnis `content/default/` erstellen, das leer ist, dann erhältst du eine Startseite die automatisch die Sprache des Besuchers ermittelt.
 
 ## Wie man eine Fehlerseite anpasst
 

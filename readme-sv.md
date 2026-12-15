@@ -10,7 +10,7 @@ Kärnfunktionalitet på din webbplats. Tillägg för Yellow. Utvecklad av Anna S
 
 ## Hur man redigerar en webbplats i en textredigerare
 
-Du kan redigera din webbplats i en textredigerare. Mappen `content` innehåller webbplatsens innehållsfilerna. Du kan redigera din webbplats här. Mappen `media` innehåller webbplatsens mediefilerna. Du kan lagra dina bilder och filer här. Mappen `system` innehåller webbplatsens systemfilerna. Du kan konfigurera inställningar här.
+Du kan redigera din webbplats i en textredigerare. Mappen `content` innehåller webbplatsens innehållsfilerna. Du kan redigera din webbplats här. Mappen `media` innehåller webbplatsens mediefilerna. Du kan lagra dina bilder och filer här. Mappen `system` innehåller webbplatsens systemfilerna. Du kan konfigurera [systeminställningarna](#inställningar-system) här.
 
 Högst upp på en sida kan du ändra `Title` och andra [sidinställningar](#inställningar-page). Nedan kan du ändra text och bilder. Om du vill att ett annat namn ska visas i navigeringen, använd `TitleNavigation` med ett kort namn för navigeringen. Textformatering med Markdown stöds. [Läs mer om textformatering](https://github.com/annaesvensson/yellow-markdown/tree/main/readme-sv.md).
 
@@ -28,7 +28,7 @@ Du kan anpassa språket på din webbplats med språkinställningar. Alla språki
 
 Standardspråket definieras i [systeminställningarna](#inställningar-system) i filen `system/extensions/yellow-system.ini`. Ett annat språk kan definieras i [sidinställningarna](#inställningar-page) högst upp på varje sida, till exempel `Language: sv`.
 
-Om du behöver flera språk på din webbplats aktiverar du flerspråkigt läget. Öppna filen `system/extensions/yellow-system.ini` och ändra `CoreMultiLanguageMode: 1`. Skapa sedan en ny innehållsmapp för varje språk och flytta de befintliga innehållsmapparna inuti. Till exempel `content/1-en/1-home`, `content/2-de/1-home` och `content/3-sv/1-home`. Du kan också skapa en extra mapp `content/default/`, som är tom, sedan får du en startsida som automatiskt känner av besökarens språk.
+Om du har en flerspråkig webbplats aktiverar du flerspråkigt läget. Öppna filen `system/extensions/yellow-system.ini` och ändra `CoreMultiLanguageMode: 1`. Skapa en ny innehållsmapp för varje språk och flytta de befintliga innehållsmapparna inuti. Till exempel `content/1-en/1-home`, `content/2-de/1-home` och `content/3-sv/1-home`. Du kan också skapa en extra mapp `content/default/`, som är tom, sedan får du en startsida som automatiskt känner av besökarens språk.
 
 ## Hur man anpassar en felsida
 
