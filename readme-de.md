@@ -10,7 +10,7 @@ Kernfunktionalität deiner Webseite. Erweiterung für Yellow. Entwickelt von Ann
 
 ## Wie man eine Webseite im Texteditor bearbeitet
 
-Du kannst deine Webseite im Texteditor bearbeiten. Das `content`-Verzeichnis enthält die Inhaltsdateien der Webseite. Hier bearbeitet man seine Webseite. Das `media`-Verzeichnis enthält die Mediendateien der Webseite. Hier speichert man seine Bilder und Dateien. Das `system`-Verzeichnis enthält die Systemdateien der Webseite. Hier findet man Konfigurationsdateien.
+Du kannst deine Webseite im Texteditor bearbeiten. Das `content`-Verzeichnis enthält die Inhaltsdateien der Webseite. Hier bearbeitet man seine Webseite. Das `media`-Verzeichnis enthält die Mediendateien der Webseite. Hier speichert man seine Bilder und Dateien. Das `system`-Verzeichnis enthält die Systemdateien der Webseite. Hier konfiguriert man Einstellungen.
 
 Ganz oben auf einer Seite kannst du `Title` und andere [Seiteneinstellungen](#einstellungen-seite) ändern. Darunter kannst du Text und Bilder ändern. Falls du einen anderen Seitentitel in der Navigation anzeigen willst, benutze `TitleNavigation` mit einem kurzen Titel für die Navigation. Textformatierung mit Markdown wird unterstützt. [Weitere Informationen zu Textformatierung](https://github.com/annaesvensson/yellow-markdown/tree/main/readme-de.md).
 
@@ -21,6 +21,16 @@ Die erste Möglichkeit besteht darin, deine Webseite mithilfe von [Erweiterungen
 Die zweite Möglichkeit besteht darin, deine Webseite mithilfe von [Einstellungen](#einstellungen) anpassen, beispielsweise den Namen deiner Webseite. Die Systemeinstellungen enthalten die Einstellungen der Webseite und aller installierten Erweiterungen. Bei einer Neuinstallation werden `Sitename`, `Author`, `Email`, `From` und `Language` automatisch festgelegt. Alle Systemeinstellungen werden in der Datei `system/extensions/yellow-system.ini` gespeichert.
 
 Die dritte Möglichkeit besteht darin, deine Webseite mithilfe von [HTML und CSS](#wie-man-html-und-css-anpasst) anzupassen. Alle HTML-Dateien befinden sich im `system/layouts`-Verzeichnis. Alle CSS-Dateien befinden sich im `system/themes`-Verzeichnis. Du kannst diese Dateien beliebig ändern und auch deine eigenen Dateien hinzufügen. Deine Änderungen werden bei der Aktualisierung der Webseite nicht überschrieben.
+
+# Wie man Sprachen anpasst
+
+Du kannst die Sprache deiner Webseite mit Spracheinstellungen anpassen. Alle Spracheinstellungen sind in der Datei `system/extensions/yellow-language.ini` gespeichert. Du kannst diese Datei beliebig ändern und auch deine eigenen Spracheinstellungen hinzufügen, beispielsweise Bildunterschriften. Deine Änderungen werden bei der Aktualisierung der Webseite nicht überschrieben.
+
+Die Standardsprache wird in den [Systemeinstellungen](#einstellungen-system) in der Datei `system/extensions/yellow-system.ini` festgelegt. Eine andere Sprache lässt sich in den [Seiteneinstellungen](#einstellungen-seite) ganz oben auf jeder Seite festlegen, zum Beispiel `Language: de`.
+
+Eine Webseite kann mehr als eine Sprache haben und möglicherweise möchtest du den Mehrsprachen-Modus verwenden. Öffne die Datei `system/extensions/yellow-system.ini` und ändere `CoreMultiLanguageMode: 1`. Erstelle dann für jede Sprache einen neuen Inhaltsordner und verschiebe die vorhandenen Inhaltsordner hinein. Zum Beispiel `content/1-en/1-home`, `content/2-de/1-home` und `content/3-sv/1-home`. Du kannst außerdem einen zusätzlichen Inhaltsordner `content/default/` erstellen, der leer ist, dann erhältst du eine Startseite die automatisch die Sprache des Besuchers erkennt.
+
+A website may have more than one language and you might want to use the multi language mode. Open file `system/extensions/yellow-system.ini` and change `CoreMultiLanguageMode: 1`. Then create a new content folder for each language and move the existing content folders inside. For example `content/1-en/1-home`, `content/2-de/1-home` and `content/3-sv/1-home`. You can also create an additional content folder `content/default/`, without anything inside, then you get a home page that automatically detects the visitor's language.
 
 ## Wie man eine Fehlerseite anpasst
 
@@ -60,14 +70,6 @@ Die folgenden Befehle sind verfügbar:
 `php yellow.php uninstall` = Erweiterungen deinstallieren, [erfordert Update-Erweiterung](https://github.com/annaesvensson/yellow-update/tree/main/readme-de.md)  
 `php yellow.php update` = Erweiterungen aktualisieren, [erfordert Update-Erweiterung](https://github.com/annaesvensson/yellow-update/tree/main/readme-de.md)  
 `php yellow.php user` = Benutzerkonten erstellen, [erfordert Edit-Erweiterung](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md)  
-
-## Wie man das Dateisystem benutzt
-
-Du kannst Inhaltsdateien im `content`-Verzeichnis speichern. Präfixe und Suffixe werden aus der URL entfernt, damit es besser aussieht. Zum Beispiel ist das Verzeichnis `content/1-home` auf deiner Webseite vorhanden als `http://website/`. Das Verzeichnis `content/2-wiki` ist auf deiner Webseite vorhanden als `http://website/wiki/`. Die Datei `content/2-wiki/wiki-example.md` ist auf deiner Webseite vorhanden als` http://website/wiki/wiki-example`. Mit anderen Worten, das was du im Dateisystem siehst ist die Webseite die du bekommt.
-
-Du kannst Mediendateien im `media`-Verzeichnis speichern. Das `media/downloads`-Verzeichnis enthält Dateien zum Herunterladen. Das `media/images-Verzeichnis` enthält Bildern. Das `media/thumbnails`-Verzeichnis enthält Miniaturbilder. Man kann auch weitere Verzeichnisse hinzufügen und Dateien so organisieren wie man will. Im Grunde genommen kann jede Mediendatei von deiner Webseite heruntergeladen werden.
-
-Während die meisten Verzeichnisse auf deiner Webseite verfügbar sind, gibt es drei Ausnahmen. Das `content/1-home`-Verzeichnis darf keine Unterverzeichnisse besitzen. Das `content/shared`-Verzeichnis ist nicht verfügbar, es kann nur in andere Verzeichnisse eingebunden werden. Das `system`-Verzeichnis ist nicht verfügbar, darauf kann nur über den virtuellen Ort `/assets/` zugegriffen werden.
 
 ## Beispiele
 

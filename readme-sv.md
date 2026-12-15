@@ -10,7 +10,7 @@ Kärnfunktionalitet på din webbplats. Tillägg för Yellow. Utvecklad av Anna S
 
 ## Hur man redigerar en webbplats i en textredigerare
 
-Du kan redigera din webbplats i en textredigerare. Mappen `content` innehåller webbplatsens innehållsfilerna. Du kan redigera din webbplats här. Mappen `media` innehåller webbplatsens mediefilerna. Du kan lagra dina bilder och filer här. Mappen `system` innehåller webbplatsens systemfilerna. Du kan hitta konfigurationsfilar här.
+Du kan redigera din webbplats i en textredigerare. Mappen `content` innehåller webbplatsens innehållsfilerna. Du kan redigera din webbplats här. Mappen `media` innehåller webbplatsens mediefilerna. Du kan lagra dina bilder och filer här. Mappen `system` innehåller webbplatsens systemfilerna. Du kan konfigurera inställningar här.
 
 Högst upp på en sida kan du ändra `Title` och andra [sidinställningar](#inställningar-page). Nedan kan du ändra text och bilder. Om du vill att ett annat namn ska visas i navigeringen, använd `TitleNavigation` med ett kort namn för navigeringen. Textformatering med Markdown stöds. [Läs mer om textformatering](https://github.com/annaesvensson/yellow-markdown/tree/main/readme-sv.md).
 
@@ -21,6 +21,14 @@ Det första alternativet är att anpassa din webbplats med hjälp av [tillägg](
 Det andra alternativet är att anpassa din webbplats med hjälp av [inställningar](#inställningar), till exempel namnet på din webbplats. Systeminställningarna innehåller inställningarna för din webbplats och för alla installerade tillägg. En ny installation kommer automatiskt att ställa in `Sitename`, `Author`, `Email`, `From` och `Language`. Alla systeminställningar lagras i filen `system/extensions/yellow-system.ini`.
 
 Det tredje alternativet är att anpassa din webbplats med hjälp av [HTML och CSS](#hur-man-anpassar-html-och-css). Alla HTML-filer finns i `system/layouts` mappen. Alla CSS-filer finns i `system/themes` mappen. Du kan ändra dessa filer som du vill och även lägga till dina egna filer. Dina ändringar kommer inte att skrivas över när webbplatsen uppdateras.
+
+## Hur man anpassar språk
+
+Du kan anpassa språket på din webbplats med språkinställningar. Alla språkinställningar lagras i filen `system/extensions/yellow-language.ini`. Du kan ändra den här filen som du vill och även lägga till dina egna språkinställningar, till exempel bildtexter. Dina ändringar kommer inte att skrivas över när webbplatsen uppdateras.
+
+Standardspråket definieras i [systeminställningarna](#inställningar-system) i filen `system/extensions/yellow-system.ini`. Ett annat språk kan definieras i [sidinställningarna](#inställningar-page) högst upp på varje sida, till exempel `Language: sv`.
+
+En webbplats kan ha mer än ett språk och du kanske vill använda flerspråkigt läget. Öppna filen `system/extensions/yellow-system.ini` och ändra `CoreMultiLanguageMode: 1`. Skapa sedan en ny innehållsmapp för varje språk och flytta de befintliga innehållsmapparna inuti. Till exempel `content/1-en/1-home`, `content/2-de/1-home` och `content/3-sv/1-home`. Du kan också skapa en extra innehållsmapp `content/default/`, som är tom, sedan får du en startsida som automatiskt känner av besökarens språk.
 
 ## Hur man anpassar en felsida
 
@@ -60,14 +68,6 @@ Följande kommandon är tillgängliga:
 `php yellow.php uninstall` = Avinstallera tillägg, [kräver update-tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md)  
 `php yellow.php update` = Uppdatera tillägg, [kräver update-tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md)  
 `php yellow.php user` = Skapa användarkonton, [kräver edit-tillägg](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md)  
-
-## Hur man använder filsystemet
-
-Du kan lagra innehållsfiler i `content` mappen. Prefix och suffix tas bort från URL:en, så att det ser bättre ut. Till exempel mappen `content/1-home` är tillgänglig på din webbplats som `http://website/`. Mappen `content/9-wiki` är tillgänglig på din webbplats som `http://website/wiki/`. Filen `content/2-wiki/wiki-example.md` är tillgänglig på din webbplats som `http://website/wiki/wiki-example`. Med andra ord det du ser i filsystemet är webbplatsen du får.
-
-Du kan lagra mediefiler i `media` mappen. Mappen `media/downloads` innehåller filer för nedladdning. Mappen `media/images` innehåller bilder. Mappen `media/thumbnails` innehåller miniatyrbilder. Du kan också lägga till fler mappar och organisera filer som du vill. I grund och botten kan alla mediefiler laddas ner från din webbplats.
-
-Medan flesta mappar är tillgängliga på din webbplats, finns det tre undantag. Mappen `content/1-home` får inte innehålla undermappar. Mappen `content/share` är inte tillgänglig, den får endast inkluderas i andra mappar. Mappen `system` är inte tillgänglig, den får endast nås via den virtuella platsen `/assets/`.
 
 ## Exempel
 

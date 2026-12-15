@@ -10,7 +10,7 @@ Core functionality of your website. Extension for Yellow. Developed by Anna Sven
 
 ## How to edit a website in a text editor
 
-You can edit your website in a text editor. The `content` folder contains the content files of the website. You can edit your website here. The `media` folder contains the media files of the website. You can store your images and files here. The `system` folder contains the system files of the website. You can find configuration files here.
+You can edit your website in a text editor. The `content` folder contains the content files of the website. You can edit your website here. The `media` folder contains the media files of the website. You can store your images and files here. The `system` folder contains the system files of the website. You can configure settings here.
 
 At the top of a page you can change `Title` and other [page settings](#settings-page). Below you can change text and images. If you want that a different page title is shown in the navigation, use `TitleNavigation` with a short title for the navigation. Text formatting with Markdown is supported. [Learn more about text formatting](https://github.com/annaesvensson/yellow-markdown).
 
@@ -38,7 +38,7 @@ You can customise the language of your website with language settings. All langu
 
 The default language is defined in the [system settings](#settings-system) in file `system/extensions/yellow-system.ini`. A different language can be defined in the [page settings](#settings-page) at the top of each page, for example `Language: en`.
 
-A website may have more than one language and you might want to use the multi language mode. Open file `system/extensions/yellow-system.ini` and change `CoreMultiLanguageMode: 1`. Then create a new content folder for each language and move the existing content folders inside. For example `content/1-en/1-home`, `content/2-de/1-home` and `content/3-sv/1-home`. You can also create an additional content folder `content/default/`, without anything inside, then you get a home page that automatically detects the visitor's language.
+A website may have more than one language and you might want to use the multi language mode. Open file `system/extensions/yellow-system.ini` and change `CoreMultiLanguageMode: 1`. Then create a new content folder for each language and move the existing content folders inside. For example `content/1-en/1-home`, `content/2-de/1-home` and `content/3-sv/1-home`. You can also create an additional content folder `content/default/`, that is empty, then you get a home page that automatically detects the visitor's language.
 
 ## How to customise an error page
 
@@ -78,14 +78,6 @@ The following commands are available:
 `php yellow.php uninstall` = Uninstall extensions, [requires update extension](https://github.com/annaesvensson/yellow-update)  
 `php yellow.php update` = Update extensions, [requires update extension](https://github.com/annaesvensson/yellow-update)  
 `php yellow.php user` = Create user accounts, [requires edit extension](https://github.com/annaesvensson/yellow-edit)  
-
-## How to use the file system
-
-You can store content files in your `content` folder. Prefix and suffix are removed from the URL, so that it looks better. For example the folder `content/1-home` is available on your website as `http://website/`. The folder `content/2-wiki` is available on your website as `http://website/wiki/`. The file `content/2-wiki/wiki-example.md` is available on your website as `http://website/wiki/wiki-example`. In other words, what you see in the file system is the website you get.
-
-You can store media files in your `media` folder. The `media/downloads` folder contains files for download. The `media/images` contains images. The `media/thumbnails` folder contains image thumbnails. You can also create additional folders and organise files as you like. Essentially, any media file can be downloaded from your website.
-
-While most folders are available on your website, there are three exceptions. The `content/1-home` folder must not contain subfolders. The `content/shared` folder is not available, it may only be included in other folders. The `system` folder is not available, it may only be accessed via the virtual location `/assets/`.
 
 ## Examples
 
