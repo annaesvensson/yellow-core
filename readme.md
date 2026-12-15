@@ -79,10 +79,10 @@ The following commands are available:
 
 ## Examples
 
-Content file with normal page:
+Content file with page title and text:
 
     ---
-    Title: Normal page
+    Title: Example page
     ---
     This is an example page.
 

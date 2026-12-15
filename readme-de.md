@@ -79,10 +79,10 @@ Die folgenden Befehle sind verfügbar:
 
 ## Beispiele
 
-Inhaltsdatei mit normaler Seite:
+Inhaltsdatei mit Seitentitel und Text:
 
     ---
-    Title: Normale Seite
+    Title: Beispielseite
     ---
     Das ist eine Beispielseite.
 

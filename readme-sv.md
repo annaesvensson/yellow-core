@@ -79,10 +79,10 @@ Följande kommandon är tillgängliga:
 
 ## Exempel
 
-Innehållsfil med normal sida:
+Innehållsfil med namn på sidan och text:
 
     ---
-    Title: Normal sida
+    Title: Exempelsida
     ---
     Detta är en exempelsida.
 
