@@ -22,15 +22,13 @@ Die zweite Möglichkeit besteht darin, deine Webseite mithilfe von [Einstellunge
 
 Die dritte Möglichkeit besteht darin, deine Webseite mithilfe von [HTML und CSS](#wie-man-html-und-css-anpasst) anzupassen. Alle HTML-Dateien befinden sich im `system/layouts`-Verzeichnis. Alle CSS-Dateien befinden sich im `system/themes`-Verzeichnis. Du kannst diese Dateien beliebig ändern und auch deine eigenen Dateien hinzufügen. Deine Änderungen werden bei der Aktualisierung der Webseite nicht überschrieben.
 
-# Wie man Sprachen anpasst
+## Wie man Sprachen anpasst
 
 Du kannst die Sprache deiner Webseite mit Spracheinstellungen anpassen. Alle Spracheinstellungen sind in der Datei `system/extensions/yellow-language.ini` gespeichert. Du kannst diese Datei beliebig ändern und auch deine eigenen Spracheinstellungen hinzufügen, beispielsweise Bildunterschriften. Deine Änderungen werden bei der Aktualisierung der Webseite nicht überschrieben.
 
 Die Standardsprache wird in den [Systemeinstellungen](#einstellungen-system) in der Datei `system/extensions/yellow-system.ini` festgelegt. Eine andere Sprache lässt sich in den [Seiteneinstellungen](#einstellungen-seite) ganz oben auf jeder Seite festlegen, zum Beispiel `Language: de`.
 
-Eine Webseite kann mehr als eine Sprache haben und möglicherweise möchtest du den Mehrsprachen-Modus verwenden. Öffne die Datei `system/extensions/yellow-system.ini` und ändere `CoreMultiLanguageMode: 1`. Erstelle dann für jede Sprache einen neuen Inhaltsordner und verschiebe die vorhandenen Inhaltsordner hinein. Zum Beispiel `content/1-en/1-home`, `content/2-de/1-home` und `content/3-sv/1-home`. Du kannst außerdem einen zusätzlichen Inhaltsordner `content/default/` erstellen, der leer ist, dann erhältst du eine Startseite die automatisch die Sprache des Besuchers erkennt.
-
-A website may have more than one language and you might want to use the multi language mode. Open file `system/extensions/yellow-system.ini` and change `CoreMultiLanguageMode: 1`. Then create a new content folder for each language and move the existing content folders inside. For example `content/1-en/1-home`, `content/2-de/1-home` and `content/3-sv/1-home`. You can also create an additional content folder `content/default/`, without anything inside, then you get a home page that automatically detects the visitor's language.
+Falls du mehrere Sprachen auf deiner Webseite benötigst, aktiviere den Mehrsprachen-Modus. Öffne die Datei `system/extensions/yellow-system.ini` und ändere `CoreMultiLanguageMode: 1`. Erstelle dann für jede Sprache einen neuen Inhaltsordner und verschiebe die vorhandenen Inhaltsordner hinein. Zum Beispiel `content/1-en/1-home`, `content/2-de/1-home` und `content/3-sv/1-home`. Du kannst außerdem einen zusätzlichen Inhaltsordner `content/default/` erstellen, der leer ist, dann erhältst du eine Startseite die automatisch die Sprache des Besuchers erkennt.
 
 ## Wie man eine Fehlerseite anpasst
 
