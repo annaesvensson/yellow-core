@@ -58,25 +58,6 @@ Ställ `Status: unlisted` i [sidinställningarna](#inställningar-page) högst u
 
 Du kan ta bort innehållsfilerna manuellt från mappen `content` eller använda [webbläsaren](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md).
 
-## Hur man använder kommandoraden
-
-För utvecklare och formgivare finns olika utvecklingsverktyg tillgängliga i kommandoraden. Detta ger dig möjlighet att till exempel [starta en webbserver](https://github.com/annaesvensson/yellow-serve/tree/main/readme-sv.md) och [generera en statisk webbplats](https://github.com/annaesvensson/yellow-generate/tree/main/readme-sv.md). De tillgängliga kommandona beror på installerade tillägg. Öppna ett terminalfönster. Gå till installationsmappen där filen `yellow.php` finns. Skriv `php yellow.php` för att visa tillgängliga kommandona.
-
-Följande kommandon är tillgängliga:
-
-`php yellow.php about` = Visa tillägg, [kräver update-tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md)  
-`php yellow.php check` = Hitta trasiga länkar, [kräver check-tillägg](https://github.com/annaesvensson/yellow-check/tree/main/readme-sv.md)  
-`php yellow.php clean` = Rengör statisk webbplats, [kräver generate-tillägg](https://github.com/annaesvensson/yellow-generate/tree/main/readme-sv.md)  
-`php yellow.php generate` = Generera statisk webbplats, [kräver generate-tillägg](https://github.com/annaesvensson/yellow-generate/tree/main/readme-sv.md)  
-`php yellow.php install` = Installera tillägg, [kräver update-tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md)  
-`php yellow.php maintain` = Underhålla tillägg, [kräver maintain-tillägg](https://github.com/annaesvensson/yellow-maintain/tree/main/readme-sv.md)  
-`php yellow.php serve` = Starta webbserver, [kräver serve-tillägg](https://github.com/annaesvensson/yellow-serve/tree/main/readme-sv.md)  
-`php yellow.php skip installation` = Hoppa över installationen, [kräver install-tillägg](https://github.com/annaesvensson/yellow-install/tree/main/readme-sv.md)  
-`php yellow.php traffic` = Skapa trafikanalyser, [kräver traffic-tillägg](https://github.com/annaesvensson/yellow-traffic/tree/main/readme-sv.md)  
-`php yellow.php uninstall` = Avinstallera tillägg, [kräver update-tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md)  
-`php yellow.php update` = Uppdatera tillägg, [kräver update-tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md)  
-`php yellow.php user` = Skapa användarkonton, [kräver edit-tillägg](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md)  
-
 ## Exempel
 
 Innehållsfil med namn på sidan och text:

@@ -58,25 +58,6 @@ Set `Status: unlisted` in the [page settings](#settings-page) at the top of a pa
 
 You can manually delete content files from the `content` folder or use the [web browser](https://github.com/annaesvensson/yellow-edit).
 
-## How to use the command line
-
-For developers and designers there are various development tools available at the command line. This allows you, for example, to [start a web server](https://github.com/annaesvensson/yellow-serve) and [generate a static website](https://github.com/annaesvensson/yellow-generate). The available commands depend on extensions installed. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php` to show available commands.
-
-The following commands are available:
-
-`php yellow.php about` = Show extensions, [requires update extension](https://github.com/annaesvensson/yellow-update)  
-`php yellow.php check` = Find broken links, [requires check extension](https://github.com/annaesvensson/yellow-check)  
-`php yellow.php clean` = Clean static website, [requires generate extension](https://github.com/annaesvensson/yellow-generate)  
-`php yellow.php generate` = Generate static website, [requires generate extension](https://github.com/annaesvensson/yellow-generate)  
-`php yellow.php install` = Install extensions, [requires update extension](https://github.com/annaesvensson/yellow-update)  
-`php yellow.php maintain` = Maintain extensions, [requires maintain extension](https://github.com/annaesvensson/yellow-maintain)  
-`php yellow.php serve` = Start web server, [requires serve extension](https://github.com/annaesvensson/yellow-serve)  
-`php yellow.php skip installation` = Skip installation, [requires install extension](https://github.com/annaesvensson/yellow-install)  
-`php yellow.php traffic` = Create traffic analytics, [requires traffic extension](https://github.com/annaesvensson/yellow-traffic)  
-`php yellow.php uninstall` = Uninstall extensions, [requires update extension](https://github.com/annaesvensson/yellow-update)  
-`php yellow.php update` = Update extensions, [requires update extension](https://github.com/annaesvensson/yellow-update)  
-`php yellow.php user` = Create user accounts, [requires edit extension](https://github.com/annaesvensson/yellow-edit)  
-
 ## Examples
 
 Content file with page title and text:
