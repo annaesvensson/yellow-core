@@ -1,6 +1,6 @@
 # Core 1.0.10
 
-Core functionality of your website. Extension for Yellow. Developed by Anna Svensson.
+Edit your website in a text editor. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 

@@ -1,6 +1,6 @@
 # Core 1.0.10
 
-Kernfunktionalität deiner Webseite. Erweiterung für Yellow. Entwickelt von Anna Svensson.
+Webseite im Texteditor bearbeiten. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 

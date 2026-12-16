@@ -1,6 +1,6 @@
 # Core 1.0.10
 
-Kärnfunktionalitet på din webbplats. Tillägg för Yellow. Utvecklad av Anna Svensson.
+Redigera din webbplats i en textredigerare. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 
