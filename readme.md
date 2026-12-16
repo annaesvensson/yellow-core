@@ -12,7 +12,7 @@ Core functionality of your website. Extension for Yellow. Developed by Anna Sven
 
 You can edit your website in a text editor. The `content` folder contains the content files of the website. You can edit your website here. The `media` folder contains the media files of the website. You can store your images and files here. The `system` folder contains the system files of the website. You can configure the [system settings](#settings-system) here.
 
-At the top of a page you can change `Title` and other [page settings](#settings-page). Below you can change text and images. If you want that a different page title is shown in the navigation, use `TitleNavigation` with a short title for the navigation. Text formatting with Markdown is supported. [Learn more about text formatting](https://github.com/annaesvensson/yellow-markdown).
+At the top of a page you can change `Title` and other [page settings](#settings-page). Below you can change text and images. If you want that a different title is shown in the navigation, use `TitleNavigation` with a short title for the navigation. Text formatting with Markdown is supported. [Learn more about text formatting](https://github.com/annaesvensson/yellow-markdown).
 
 ## How to customise a website
 
