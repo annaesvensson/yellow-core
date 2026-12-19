@@ -111,9 +111,9 @@ Content file for error page:
 Content file for page footer:
 
     ---
-    Title: Footer
+    Title: Page footer
     ---
-    Copyright © Website 
+    Copyright © Website
 
 Layout file for default page:
 

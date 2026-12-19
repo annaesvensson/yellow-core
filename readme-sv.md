@@ -110,9 +110,9 @@ Innehållsfil för felsidan:
 Innehållsfil för sidfoten:
 
     ---
-    Title: Footer
+    Title: Page footer
     ---
-    Copyright © Webbplats 
+    Copyright © Webbplats
 
 Layoutfil för standardsidan:
 

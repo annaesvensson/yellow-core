@@ -110,9 +110,9 @@ Inhaltsdatei für Fehlerseite:
 Inhaltsdatei für Fußzeile:
 
     ---
-    Title: Footer
+    Title: Page footer
     ---
-    Copyright © Webseite 
+    Copyright © Webseite
 
 Layoutdatei für Standard-Seite:
 
