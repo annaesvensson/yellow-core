@@ -191,6 +191,7 @@ Layoutfil för standardsidan:
 `content/1-home/page.md` = innehållsfil för hemsidan  
 `content/shared/page-error-404.md` = innehållsfil för felsidan  
 `content/shared/page-footer.md` = innehållsfil för sidfoten  
+`content/shared/page-new-default.md` = innehållsfil för ny sida i [webbläsaren](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md)  
 `system/layouts/default.html` = layoutfil för standardsidan  
 `system/layouts/error.html` = layoutfil för felsidan  
 `system/layouts/header.html` = layoutfil för standard HTML-header  

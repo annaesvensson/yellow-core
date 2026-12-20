@@ -191,6 +191,7 @@ Layoutdatei für Standard-Seite:
 `content/1-home/page.md` = Inhaltsdatei für die Startseite  
 `content/shared/page-error-404.md` = Inhaltsdatei für Fehlerseite  
 `content/shared/page-footer.md` = Inhaltsdatei für Fußzeile  
+`content/shared/page-new-default.md` = Inhaltsdatei für neue Seite im [Webbrowser](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md)  
 `system/layouts/default.html` = Layoutdatei für Standard-Seite  
 `system/layouts/error.html` = Layoutdatei für Fehler-Seite  
 `system/layouts/header.html` = Layoutdatei für Standard-HTML-Header  

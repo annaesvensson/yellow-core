@@ -56,7 +56,7 @@ Set `Status: unlisted` in the [page settings](#settings-page) at the top of a pa
 
 ## How to delete a page
 
-You can manually delete content files from the `content` folder or use the [web browser](https://github.com/annaesvensson/yellow-edit).
+You can manually delete content files from the `content` folder or use a [web browser](https://github.com/annaesvensson/yellow-edit).
 
 ## Examples
 
@@ -191,7 +191,8 @@ Layout file for default page:
 
 `content/1-home/page.md` = content file for home page  
 `content/shared/page-error-404.md` = content file for error page  
-`content/shared/page-footer.md` = content file for page footer  
+`content/shared/page-footer.md` = content file for page footer
+`content/shared/page-new-default.md` = content file for new page in a [web browser](https://github.com/annaesvensson/yellow-edit)  
 `system/layouts/default.html` = layout file for default page  
 `system/layouts/error.html` = layout file for error page  
 `system/layouts/header.html` = layout file for default HTML header  
