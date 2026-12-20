@@ -44,11 +44,11 @@ Bei fehlenden Dateien und anderen Fehlern wird eine Fehlerseite angezeigt. Du ka
 
 ## Wie man eine Fußzeile anpasst
 
-Eine Fußzeile kann am unteren Rand aller Seiten angezeigt werden. Du kannst die Fußzeile anpassen indem du die Datei `content/shared/footer.md` bearbeitest. Du kannst auch die HTML-Dateien im `system/layouts`-Verzeichnis bearbeiten, wenn du den Standard-HTML-Footer anpassen möchtest.
+Eine Fußzeile kann am unteren Rand aller Seiten angezeigt werden. Du kannst die Fußzeile anpassen indem du die Datei `content/shared/page-footer.md` bearbeitest. Du kannst auch die HTML-Dateien im `system/layouts`-Verzeichnis bearbeiten, wenn du den Standard-HTML-Footer anpassen möchtest.
 
 ## Wie man eine Seite weiterleitet
 
-Ganz oben auf einer Seite kannst du `Redirect` in den [Seiteneinstellungen](#einstellungen-seite) festlegen. Beispielsweise `Redirect: /wiki/wiki-example-page` oder `Redirect: https://mayberg.se/yellow-content-management-system`. Die Seite wird dann zu einer anderen Seite oder URL weitergeleitet. Du kannst die Seite weiterhin im [Webbrowser](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md) und Texteditor bearbeiten.
+Ganz oben auf einer Seite kannst du `Redirect` in den [Seiteneinstellungen](#einstellungen-seite) festlegen. Beispielsweise `Redirect: /wiki/wiki-example-page` oder `Redirect: http://website/yellow-content-management-system`. Die Seite wird dann zu einer anderen Seite oder URL weitergeleitet. Du kannst die Seite weiterhin im [Webbrowser](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md) und Texteditor bearbeiten.
 
 ## Wie man eine Seite versteckt
 
@@ -110,7 +110,7 @@ Inhaltsdatei für Fehlerseite:
 Inhaltsdatei für Fußzeile:
 
     ---
-    Title: Page footer
+    Title: Fußzeile
     ---
     Copyright © Webseite
 
@@ -190,7 +190,7 @@ Layoutdatei für Standard-Seite:
 
 `content/1-home/page.md` = Inhaltsdatei für die Startseite  
 `content/shared/page-error-404.md` = Inhaltsdatei für Fehlerseite  
-`content/shared/footer.md` = Inhaltsdatei für Fußzeile  
+`content/shared/page-footer.md` = Inhaltsdatei für Fußzeile  
 `system/layouts/default.html` = Layoutdatei für Standard-Seite  
 `system/layouts/error.html` = Layoutdatei für Fehler-Seite  
 `system/layouts/header.html` = Layoutdatei für Standard-HTML-Header  

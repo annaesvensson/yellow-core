@@ -44,11 +44,11 @@ An error page will be displayed for missing files and other errors. You can cust
 
 ## How to customise a page footer
 
-A page footer can be displayed at the bottom of every page. You can customise the page footer by editing file `content/shared/footer.md`. You can also edit the HTML files in your `system/layouts` folder, if you want to customise the default HTML footer.
+A page footer can be displayed at the bottom of every page. You can customise the page footer by editing file `content/shared/page-footer.md`. You can also edit the HTML files in your `system/layouts` folder, if you want to customise the default HTML footer.
 
 ## How to redirect a page
 
-Set `Redirect` in the [page settings](#settings-page) at the top of a page. For example `Redirect: /wiki/wiki-example-page` or `Redirect: https://mayberg.se/yellow-content-management-system`. The page will be redirected to another page or URL. You can continue to edit the page in the [web browser](https://github.com/annaesvensson/yellow-edit) and text editor.
+Set `Redirect` in the [page settings](#settings-page) at the top of a page. For example `Redirect: /wiki/wiki-example-page` or `Redirect: http://website/yellow-content-management-system`. The page will be redirected to another page or URL. You can continue to edit the page in the [web browser](https://github.com/annaesvensson/yellow-edit) and text editor.
 
 ## How to hide a page
 
@@ -191,7 +191,7 @@ Layout file for default page:
 
 `content/1-home/page.md` = content file for home page  
 `content/shared/page-error-404.md` = content file for error page  
-`content/shared/footer.md` = content file for page footer  
+`content/shared/page-footer.md` = content file for page footer  
 `system/layouts/default.html` = layout file for default page  
 `system/layouts/error.html` = layout file for error page  
 `system/layouts/header.html` = layout file for default HTML header  
