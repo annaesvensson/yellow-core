@@ -44,7 +44,7 @@ En felsida visas vid saknade filer och andra fel. Du kan anpassa felsidan för s
 
 ## How man anpassar en sidfot
 
-En sidfot kan visas längst ner på alla sidor. Du kan anpassa sidfoten genom att redigera filen `content/shared/page-footer.md`. Du kan också redigera HTML-filerna i `system/layouts` mappen om du vill anpassa standard HTML-footer.
+En sidfot kan visas längst ner på alla sidor. Du kan anpassa sidfoten genom att redigera filen `content/shared/page-footer-default.md`. Du kan också redigera HTML-filerna i `system/layouts` mappen om du vill anpassa standard HTML-footer.
 
 ## Hur man omdirigerar en sida
 
@@ -190,7 +190,7 @@ Layoutfil för standardsidan:
 
 `content/1-home/page.md` = innehållsfil för hemsidan  
 `content/shared/page-error-404.md` = innehållsfil för felsidan  
-`content/shared/page-footer.md` = innehållsfil för sidfoten  
+`content/shared/page-footer-default.md` = innehållsfil för sidfoten  
 `content/shared/page-new-default.md` = innehållsfil för ny sida i [webbläsaren](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md)  
 `system/layouts/default.html` = layoutfil för standardsidan  
 `system/layouts/error.html` = layoutfil för felsidan  

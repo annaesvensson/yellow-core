@@ -44,7 +44,7 @@ An error page will be displayed for missing files and other errors. You can cust
 
 ## How to customise a page footer
 
-A page footer can be displayed at the bottom of every page. You can customise the page footer by editing file `content/shared/page-footer.md`. You can also edit the HTML files in your `system/layouts` folder, if you want to customise the default HTML footer.
+A page footer can be displayed at the bottom of every page. You can customise the page footer by editing file `content/shared/page-footer-default.md`. You can also edit the HTML files in your `system/layouts` folder, if you want to customise the default HTML footer.
 
 ## How to redirect a page
 
@@ -191,7 +191,7 @@ Layout file for default page:
 
 `content/1-home/page.md` = content file for home page  
 `content/shared/page-error-404.md` = content file for error page  
-`content/shared/page-footer.md` = content file for page footer  
+`content/shared/page-footer-default.md` = content file for page footer  
 `content/shared/page-new-default.md` = content file for new page in a [web browser](https://github.com/annaesvensson/yellow-edit)  
 `system/layouts/default.html` = layout file for default page  
 `system/layouts/error.html` = layout file for error page  
