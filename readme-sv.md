@@ -10,7 +10,7 @@ Redigera din webbplats i en textredigerare. Tillägg för Yellow. Utvecklad av A
 
 ## Hur man redigerar en webbplats i en textredigerare
 
-Du kan redigera din webbplats i en textredigerare. Mappen `content` innehåller webbplatsens innehållsfilerna. Du kan redigera din webbplats här. Mappen `media` innehåller webbplatsens mediefilerna. Du kan lagra dina bilder och filer här. Mappen `system` innehåller webbplatsens systemfilerna. Du kan konfigurera [systeminställningarna](#inställningar-system) här.
+Du kan redigera din webbplats i en textredigerare. Mappen `content` innehåller webbplatsens innehållsfilerna. Du kan redigera din webbplats här. Mappen `media` innehåller webbplatsens mediefilerna. Du kan lagra dina bilder här. Mappen `system` innehåller webbplatsens systemfilerna. Du kan konfigurera [systeminställningarna](#inställningar-system) här.
 
 Högst upp på en sida kan du ändra `Title` och andra [sidinställningar](#inställningar-page). Nedan kan du ändra text och bilder. Om du vill att ett annat namn ska visas i navigeringen, använd `TitleNavigation` med ett kort namn för navigeringen. Textformatering med Markdown stöds. [Läs mer om textformatering](https://github.com/annaesvensson/yellow-markdown/tree/main/readme-sv.md).
 
@@ -18,9 +18,19 @@ Högst upp på en sida kan du ändra `Title` och andra [sidinställningar](#inst
 
 Det första alternativet är att anpassa din webbplats med hjälp av [tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md). Det finns tillägg med ytterligare funktioner, språk och teman som du kan installera. Tanken är att en ny installation inkluderar de viktigaste sakerna för en liten webbsida. Du kan installera fler tillägg senare och även göra dina egna tillägg. Detta ger dig möjlighet att anpassa nästan alla aspekter av en webbplats.
 
-Det andra alternativet är att anpassa din webbplats med hjälp av [inställningar](#inställningar), till exempel namnet på din webbplats. Systeminställningarna innehåller inställningarna för din webbplats och för alla installerade tillägg. En ny installation kommer automatiskt att ställa in `Sitename`, `Author`, `Email`, `From` och `Language`. Alla systeminställningar lagras i filen `system/extensions/yellow-system.ini`.
+Det andra alternativet är att anpassa din webbplats med hjälp av [inställningar](#hur-man-anpassar-inställningar), till exempel namnet på din webbplats. Systeminställningarna innehåller inställningarna för din webbplats och för alla installerade tillägg. En ny installation kommer automatiskt att ställa in `Sitename`, `Author`, `Email`, `From` och `Language`. Alla systeminställningar lagras i filen `system/extensions/yellow-system.ini`.
 
 Det tredje alternativet är att anpassa din webbplats med hjälp av [HTML och CSS](#hur-man-anpassar-html-och-css). Alla HTML-filer finns i `system/layouts` mappen. Alla CSS-filer finns i `system/themes` mappen. Du kan ändra dessa filer som du vill och även lägga till dina egna filer. Dina ändringar kommer inte att skrivas över när webbplatsen uppdateras.
+
+## Hur man anpassar inställningar
+
+Du kan anpassa funktionaliteten på din webbplats med konfigurationsfiler. [Systeminställningarna](#inställningar-system) innehåller inställningarna för din webbplats och för alla installerade tillägg. En ny installation kommer automatiskt att ställa in `Sitename`, `Author`, `Email`, `From` och `Language`. Alla systeminställningar lagras i filen `system/extensions/yellow-system.ini`.
+
+Du kan anpassa språket på din webbplats med språkinställningar. Alla språkinställningar lagras i filen `system/extensions/yellow-language.ini`. Du kan ändra den här filen som du vill och även lägga till dina egna språkinställningar, till exempel bildtexter. Dina ändringar kommer inte att skrivas över när webbplatsen uppdateras.
+
+Standardspråket definieras i [systeminställningarna](#inställningar-system) i filen `system/extensions/yellow-system.ini`. Ett annat språk kan definieras i [sidinställningarna](#inställningar-page) högst upp på varje sida, till exempel `Language: sv`.
+
+Om du har en flerspråkig webbplats aktiverar du flerspråkigt läget. Öppna filen `system/extensions/yellow-system.ini` och ändra `CoreMultiLanguageMode: 1`. Skapa en ny innehållsmapp för varje språk och flytta de befintliga innehållsmapparna inuti. Till exempel `content/1-en/1-home`, `content/2-de/1-home` och `content/3-sv/1-home`. Du kan också skapa en extra mapp `content/default/`, som är tom, sedan får du en startsida som automatiskt känner av besökarens språk.
 
 ## Hur man anpassar HTML och CSS
 
@@ -29,14 +39,6 @@ Du kan anpassa utseendet på din webbplats med HTML och CSS. Alla HTML-filer fin
 Standardtemat definieras i [systeminställningarna](#inställningar-system) i filen `system/extensions/yellow-system.ini`. Ett annat tema kan definieras i [sidinställningarna](#inställningar-page) högst upp på varje sida, till exempel `Theme: stockholm`.
 
 En webbplats kan innehålla HTML, CSS, JavaScript och andra filer, som ofta kallas assets. Du kan ändra dessa filer som du vill eller ta bort dem om du inte behöver dem. Direkt åtkomst till `system` mappen är inte tillåten. Därför är assets tillgängliga via den virtuella platsen `/assets/`. Filformaten CSS, GIF, ICO, JS, JPEG, JPG, JSON, MAP, PNG, SCSS, SVG, WEBMANIFEST, WOFF och WOFF2 stöds. Till exempel skulle CSS-filen för Stockholm-temat vara filen` system/themes/stockholm.css`, som finns tillgänglig på din webbplats som `http://website/assets/stockholm.css`.
-
-## Hur man anpassar språk
-
-Du kan anpassa språket på din webbplats med språkinställningar. Alla språkinställningar lagras i filen `system/extensions/yellow-language.ini`. Du kan ändra den här filen som du vill och även lägga till dina egna språkinställningar, till exempel bildtexter. Dina ändringar kommer inte att skrivas över när webbplatsen uppdateras.
-
-Standardspråket definieras i [systeminställningarna](#inställningar-system) i filen `system/extensions/yellow-system.ini`. Ett annat språk kan definieras i [sidinställningarna](#inställningar-page) högst upp på varje sida, till exempel `Language: sv`.
-
-Om du har en flerspråkig webbplats aktiverar du flerspråkigt läget. Öppna filen `system/extensions/yellow-system.ini` och ändra `CoreMultiLanguageMode: 1`. Skapa en ny innehållsmapp för varje språk och flytta de befintliga innehållsmapparna inuti. Till exempel `content/1-en/1-home`, `content/2-de/1-home` och `content/3-sv/1-home`. Du kan också skapa en extra mapp `content/default/`, som är tom, sedan får du en startsida som automatiskt känner av besökarens språk.
 
 ## Hur man anpassar en felsida
 
@@ -124,6 +126,22 @@ Layoutfil för standardsidan:
     </div>
     </div>
     <?php $this->yellow->layout("footer") ?>
+
+Konfigurera inställningar för din webbplats i systeminställningarna:
+
+    Sitename: Anna Svensson Design
+    Author: Anna Svensson
+    Email: anna@svensson.com
+    From: noreply@svensson.com
+    Language: sv
+
+Konfigurera bildtexter i språkinställningarna:
+
+    Language: sv
+    media/images/photo.jpg: Detta är en exempelbild
+    media/images/photo-2387365-fika-time.jpg: Fika är en viktig del av vardagen i Sverige. Bild: Taylor Franz
+    media/images/photo-2493837-lake-and-forest.jpg: Sjö och skog på sommaren. Bild: Anatoliy Gromov
+    media/images/photo-album/screenshot-2020-01.png: En liten webbplats av Adam Engel från Sverige.
 
 ## Inställningar
 

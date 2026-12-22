@@ -10,7 +10,7 @@ Webseite im Texteditor bearbeiten. Erweiterung für Yellow. Entwickelt von Anna 
 
 ## Wie man eine Webseite im Texteditor bearbeitet
 
-Du kannst deine Webseite im Texteditor bearbeiten. Das `content`-Verzeichnis enthält die Inhaltsdateien der Webseite. Hier bearbeitet man seine Webseite. Das `media`-Verzeichnis enthält die Mediendateien der Webseite. Hier speichert man seine Bilder und Dateien. Das `system`-Verzeichnis enthält die Systemdateien der Webseite. Hier konfiguriert man die [Systemeinstellungen](#einstellungen-system).
+Du kannst deine Webseite im Texteditor bearbeiten. Das `content`-Verzeichnis enthält die Inhaltsdateien der Webseite. Hier bearbeitet man seine Webseite. Das `media`-Verzeichnis enthält die Mediendateien der Webseite. Hier speichert man seine Bilder. Das `system`-Verzeichnis enthält die Systemdateien der Webseite. Hier konfiguriert man die [Systemeinstellungen](#einstellungen-system).
 
 Ganz oben auf einer Seite kannst du `Title` und andere [Seiteneinstellungen](#einstellungen-seite) ändern. Darunter kannst du Text und Bilder ändern. Falls du einen anderen Titel in der Navigation anzeigen willst, benutze `TitleNavigation` mit einem kurzen Titel für die Navigation. Textformatierung mit Markdown wird unterstützt. [Weitere Informationen zu Textformatierung](https://github.com/annaesvensson/yellow-markdown/tree/main/readme-de.md).
 
@@ -18,9 +18,19 @@ Ganz oben auf einer Seite kannst du `Title` und andere [Seiteneinstellungen](#ei
 
 Die erste Möglichkeit besteht darin, deine Webseite mithilfe von [Erweiterungen](https://github.com/annaesvensson/yellow-update/tree/main/readme-de.md) anzupassen. Es gibt Erweiterungen mit zusätzlichen Funktionen, Sprachen und Themes die du installieren kannst. Die Idee dahinter ist, dass eine Neuinstallation die wichtigsten Dinge für eine kleine Webseite mitbringt. Du kannst später weitere Erweiterungen installieren und auch deine eigenen Erweiterungen erstellen. Das gibt dir die Möglichkeit nahezu jeden Aspekt einer Webseite anzupassen.
 
-Die zweite Möglichkeit besteht darin, deine Webseite mithilfe von [Einstellungen](#einstellungen) anpassen, beispielsweise den Namen deiner Webseite. Die Systemeinstellungen enthalten die Einstellungen der Webseite und aller installierten Erweiterungen. Bei einer Neuinstallation werden `Sitename`, `Author`, `Email`, `From` und `Language` automatisch festgelegt. Alle Systemeinstellungen werden in der Datei `system/extensions/yellow-system.ini` gespeichert.
+Die zweite Möglichkeit besteht darin, deine Webseite mithilfe von [Einstellungen](#wie-man-einstellungen-anpasst) anpassen, beispielsweise den Namen deiner Webseite. Die Systemeinstellungen enthalten die Einstellungen der Webseite und aller installierten Erweiterungen. Bei einer Neuinstallation werden `Sitename`, `Author`, `Email`, `From` und `Language` automatisch festgelegt. Alle Systemeinstellungen werden in der Datei `system/extensions/yellow-system.ini` gespeichert.
 
 Die dritte Möglichkeit besteht darin, deine Webseite mithilfe von [HTML und CSS](#wie-man-html-und-css-anpasst) anzupassen. Alle HTML-Dateien befinden sich im `system/layouts`-Verzeichnis. Alle CSS-Dateien befinden sich im `system/themes`-Verzeichnis. Du kannst diese Dateien beliebig ändern und auch deine eigenen Dateien hinzufügen. Deine Änderungen werden bei der Aktualisierung der Webseite nicht überschrieben.
+
+## Wie man Einstellungen anpasst
+
+Du kannst die Funktionalität deiner Webseite mit Konfigurationsdateien anpassen. Die [Systemeinstellungen](#einstellungen-system) enthalten die Einstellungen der Webseite und aller installierten Erweiterungen. Bei einer Neuinstallation werden `Sitename`, `Author`, `Email`, `From` und `Language` automatisch festgelegt. Alle Systemeinstellungen werden in der Datei `system/extensions/yellow-system.ini` gespeichert.
+
+Du kannst die Sprache deiner Webseite mit Spracheinstellungen anpassen. Alle Spracheinstellungen sind in der Datei `system/extensions/yellow-language.ini` gespeichert. Du kannst diese Datei beliebig ändern und auch deine eigenen Spracheinstellungen hinzufügen, beispielsweise Bildunterschriften. Deine Änderungen werden bei der Aktualisierung der Webseite nicht überschrieben.
+
+Die Standardsprache wird in den [Systemeinstellungen](#einstellungen-system) in der Datei `system/extensions/yellow-system.ini` festgelegt. Eine andere Sprache lässt sich in den [Seiteneinstellungen](#einstellungen-seite) ganz oben auf jeder Seite festlegen, zum Beispiel `Language: de`.
+
+Falls du eine mehrsprachige Webseite hast, aktiviere den Mehrsprachen-Modus. Öffne die Datei `system/extensions/yellow-system.ini` und ändere `CoreMultiLanguageMode: 1`. Erstelle für jede Sprache ein neues Inhaltsverzeichnis und verschiebe die vorhandenen Inhaltsverzeichnisse hinein. Zum Beispiel `content/1-en/1-home`, `content/2-de/1-home` und `content/3-sv/1-home`. Du kannst außerdem ein zusätzliches Verzeichnis `content/default/` erstellen, das leer ist, dann erhältst du eine Startseite die automatisch die Sprache des Besuchers ermittelt.
 
 ## Wie man HTML und CSS anpasst
 
@@ -29,14 +39,6 @@ Du kannst das Aussehen deiner Webseite mit HTML und CSS anpassen. Alle HTML-Date
 Das Standard-Theme wird in den [Systemeinstellungen](#einstellungen-system) in der Datei `system/extensions/yellow-system.ini` festgelegt. Ein anderes Theme lässt sich in den [Seiteneinstellungen](#einstellungen-seite) ganz oben auf jeder Seite festlegen, zum Beispiel `Theme: stockholm`.
 
 Eine Webseite kann HTML, CSS, JavaScript und weitere Dateien enthalten, die allgemein als Assets bezeichnet werden. Du kannst diese Dateien beliebig ändern oder löschen falls du sie nicht benötigst. Ein direkter Zugriff auf das `system`-Verzeichnis ist nicht erlaubt. Daher werden Assets über den virtuellen Ort `/assets/` verfügbar gemacht. Die Dateiformate CSS, GIF, ICO, JS, JPEG, JPG, JSON, MAP, PNG, SCSS, SVG, WEBMANIFEST, WOFF und WOFF2 werden unterstützt. Zum Beispiel wäre die CSS-Datei für das Stockholm-Theme die Datei `system/themes/stockholm.css`, vorhanden auf deiner Webseite als `http://website/assets/stockholm.css`.
-
-## Wie man Sprachen anpasst
-
-Du kannst die Sprache deiner Webseite mit Spracheinstellungen anpassen. Alle Spracheinstellungen sind in der Datei `system/extensions/yellow-language.ini` gespeichert. Du kannst diese Datei beliebig ändern und auch deine eigenen Spracheinstellungen hinzufügen, beispielsweise Bildunterschriften. Deine Änderungen werden bei der Aktualisierung der Webseite nicht überschrieben.
-
-Die Standardsprache wird in den [Systemeinstellungen](#einstellungen-system) in der Datei `system/extensions/yellow-system.ini` festgelegt. Eine andere Sprache lässt sich in den [Seiteneinstellungen](#einstellungen-seite) ganz oben auf jeder Seite festlegen, zum Beispiel `Language: de`.
-
-Falls du eine mehrsprachige Webseite hast, aktiviere den Mehrsprachen-Modus. Öffne die Datei `system/extensions/yellow-system.ini` und ändere `CoreMultiLanguageMode: 1`. Erstelle für jede Sprache ein neues Inhaltsverzeichnis und verschiebe die vorhandenen Inhaltsverzeichnisse hinein. Zum Beispiel `content/1-en/1-home`, `content/2-de/1-home` und `content/3-sv/1-home`. Du kannst außerdem ein zusätzliches Verzeichnis `content/default/` erstellen, das leer ist, dann erhältst du eine Startseite die automatisch die Sprache des Besuchers ermittelt.
 
 ## Wie man eine Fehlerseite anpasst
 
@@ -124,6 +126,22 @@ Layoutdatei für Standard-Seite:
     </div>
     </div>
     <?php $this->yellow->layout("footer") ?>
+
+Einstellungen der Webseite in den Systemeinstellungen festlegen:
+
+    Sitename: Anna Svensson Design
+    Author: Anna Svensson
+    Email: anna@svensson.com
+    From: noreply@svensson.com
+    Language: de
+
+Bildunterschriften in den Spracheinstellungen festlegen:
+
+    Language: de
+    media/images/photo.jpg: Das ist ein Beispielbild
+    media/images/photo-2387365-fika-time.jpg: Fika ist ein wichtiger Teil des Lebens in Schweden. Bild: Taylor Franz
+    media/images/photo-2493837-lake-and-forest.jpg: See und Wald im Sommer. Bild: Anatoliy Gromov
+    media/images/photo-album/screenshot-2020-01.png: Eine kleine Webseite von Adam Engel aus Schweden.
 
 ## Einstellungen
 
