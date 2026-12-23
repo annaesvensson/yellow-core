@@ -127,7 +127,7 @@ Layoutfil för standardsidan:
     </div>
     <?php $this->yellow->layout("footer") ?>
 
-Konfigurera inställningar för din webbplats i systeminställningarna:
+Konfigurera grundläggande inställningar i systeminställningarna:
 
     Sitename: Anna Svensson Design
     Author: Anna Svensson

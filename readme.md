@@ -128,7 +128,7 @@ Layout file for default page:
     </div>
     <?php $this->yellow->layout("footer") ?>
 
-Configuring settings of your website in the system settings:
+Configuring basic settings in the system settings:
 
     Sitename: Anna Svensson Design
     Author: Anna Svensson
