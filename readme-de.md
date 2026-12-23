@@ -18,13 +18,13 @@ Ganz oben auf einer Seite kannst du `Title` und andere [Seiteneinstellungen](#ei
 
 Die erste Möglichkeit besteht darin, deine Webseite mithilfe von [Erweiterungen](https://github.com/annaesvensson/yellow-update/tree/main/readme-de.md) anzupassen. Es gibt Erweiterungen mit zusätzlichen Funktionen, Sprachen und Themes die du installieren kannst. Die Idee dahinter ist, dass eine Neuinstallation die wichtigsten Dinge für eine kleine Webseite mitbringt. Du kannst später weitere Erweiterungen installieren und auch deine eigenen Erweiterungen erstellen. Das gibt dir die Möglichkeit nahezu jeden Aspekt einer Webseite anzupassen.
 
-Die zweite Möglichkeit besteht darin, deine Webseite mithilfe von [Einstellungen](#wie-man-einstellungen-anpasst) anpassen, beispielsweise den Namen deiner Webseite. Alle Systemeinstellungen werden in der Datei `system/extensions/yellow-system.ini` gespeichert. Die Systemeinstellungen enthalten die Einstellungen der Webseite und installierter Erweiterungen. Bei einer Neuinstallation werden `Sitename`, `Author`, `Email`, `From` und `Language` automatisch festgelegt.
+Die zweite Möglichkeit besteht darin, deine Webseite mithilfe von [Einstellungen](#wie-man-einstellungen-anpasst) anpassen, beispielsweise den Namen deiner Webseite. Alle Systemeinstellungen werden in der Datei `system/extensions/yellow-system.ini` gespeichert. Die Systemeinstellungen enthalten die Einstellungen deiner Webseite und der installierten Erweiterungen. Bei einer Neuinstallation werden `Sitename`, `Author`, `Email`, `From` und `Language` automatisch festgelegt.
 
 Die dritte Möglichkeit besteht darin, deine Webseite mithilfe von [HTML und CSS](#wie-man-html-und-css-anpasst) anzupassen. Alle HTML-Dateien befinden sich im `system/layouts`-Verzeichnis. Alle CSS-Dateien befinden sich im `system/themes`-Verzeichnis. Du kannst diese Dateien beliebig ändern und auch deine eigenen Dateien hinzufügen. Deine Änderungen werden bei der Aktualisierung der Webseite nicht überschrieben.
 
 ## Wie man Einstellungen anpasst
 
-Du kannst die Funktionalität deiner Webseite mit Konfigurationsdateien anpassen. Alle Systemeinstellungen werden in der Datei `system/extensions/yellow-system.ini` gespeichert. Die Systemeinstellungen enthalten die Einstellungen der Webseite und installierter Erweiterungen. Bei einer Neuinstallation werden `Sitename`, `Author`, `Email`, `From` und `Language` automatisch festgelegt.
+Du kannst die Funktionalität deiner Webseite mit Konfigurationsdateien anpassen. Alle Systemeinstellungen werden in der Datei `system/extensions/yellow-system.ini` gespeichert. Die Systemeinstellungen enthalten die Einstellungen deiner Webseite und der installierten Erweiterungen. Bei einer Neuinstallation werden `Sitename`, `Author`, `Email`, `From` und `Language` automatisch festgelegt.
 
 Du kannst die Sprache deiner Webseite mit Spracheinstellungen anpassen. Alle Spracheinstellungen sind in der Datei `system/extensions/yellow-language.ini` gespeichert. Du kannst diese Datei beliebig ändern und auch deine eigenen Spracheinstellungen hinzufügen, beispielsweise Bildunterschriften. Deine Änderungen werden bei der Aktualisierung der Webseite nicht überschrieben.
 
@@ -127,7 +127,7 @@ Layoutdatei für Standard-Seite:
     </div>
     <?php $this->yellow->layout("footer") ?>
 
-Einstellungen der Webseite in den Systemeinstellungen festlegen:
+Einstellungen deiner Webseite in den Systemeinstellungen festlegen:
 
     Sitename: Anna Svensson Design
     Author: Anna Svensson
