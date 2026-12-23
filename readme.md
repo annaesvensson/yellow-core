@@ -30,7 +30,7 @@ You can customise the language of your website with language settings. All langu
 
 The default language is defined in the [system settings](#settings-system) in file `system/extensions/yellow-system.ini`. A different language can be defined in the [page settings](#settings-page) at the top of each page, for example `Language: en`.
 
-If you have a multilingual website, then activate the multi language mode. Open file `system/extensions/yellow-system.ini` and change `CoreMultiLanguageMode: 1`. Create a new content folder for each language and move the existing content folders inside. For example `content/1-en/1-home`, `content/2-de/1-home` and `content/3-sv/1-home`. You can also create an additional folder `content/default/`, that is empty, then you get a home page that automatically detects the visitor's language.
+If you want to make a multilingual website, then activate the multi language mode. Open file `system/extensions/yellow-system.ini` and change `CoreMultiLanguageMode: 1`. Create a new content folder for each language and move the existing content folders inside. For example `content/1-en/1-home`, `content/2-de/1-home` and `content/3-sv/1-home`. You can also create an additional folder `content/default/`, that is empty, then you get a home page `http://website/` that automatically detects the visitor's language.
 
 ## How to customise HTML and CSS
 
@@ -140,8 +140,8 @@ Configuring image captions in the language settings:
 
     Language: en
     media/images/photo.jpg: This is an example image
+    media/images/photo-2293837-lake-and-forest.jpg: Lake and forest in the summer. Photo: Anatoliy Gromov
     media/images/photo-2387365-fika-time.jpg: Fika is an important part of life in Sweden. Photo: Taylor Franz
-    media/images/photo-2493837-lake-and-forest.jpg: Lake and forest in the summer. Photo: Anatoliy Gromov
     media/images/photo-album/screenshot-2020-01.png: A small website by Adam Engel from Sweden.
 
 ## Settings
