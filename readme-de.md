@@ -30,7 +30,7 @@ Du kannst die Sprache deiner Webseite mit Spracheinstellungen anpassen. Alle Spr
 
 Die Standardsprache wird in den [Systemeinstellungen](#einstellungen-system) in der Datei `system/extensions/yellow-system.ini` festgelegt. Eine andere Sprache lässt sich in den [Seiteneinstellungen](#einstellungen-seite) ganz oben auf jeder Seite festlegen, zum Beispiel `Language: de`.
 
-Falls du eine mehrsprachige Webseite machen möchtest, aktiviere den Mehrsprachen-Modus. Öffne die Datei `system/extensions/yellow-system.ini` und ändere `CoreMultiLanguageMode: 1`. Erstelle für jede Sprache ein neues Inhaltsverzeichnis und verschiebe die vorhandenen Inhaltsverzeichnisse hinein. Zum Beispiel `content/1-en/1-home`, `content/2-de/1-home` und `content/3-sv/1-home`. Du kannst außerdem ein zusätzliches Verzeichnis `content/default/` erstellen, das leer ist, dann erhältst du eine Startseite die automatisch die Sprache des Besuchers ermittelt.
+Falls du eine mehrsprachige Webseite machen möchtest, aktiviere den Mehrsprachen-Modus. Öffne die Datei `system/extensions/yellow-system.ini` und ändere `CoreMultiLanguageMode: 1`. Erstelle für jede Sprache ein neues Inhaltsverzeichnis und verschiebe die vorhandenen Inhaltsverzeichnisse hinein. Zum Beispiel `content/1-en/1-home`, `content/2-de/1-home` und `content/3-sv/1-home`. Du kannst außerdem ein zusätzliches Verzeichnis `content/default/` erstellen, das leer ist, dann erhältst du eine Startseite welche die Sprache des Besuchers ermittelt.
 
 ## Wie man HTML und CSS anpasst
 
