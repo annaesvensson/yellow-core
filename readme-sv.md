@@ -30,7 +30,7 @@ Du kan anpassa språket på din webbplats med språkinställningar. Alla språki
 
 Standardspråket definieras i [systeminställningarna](#inställningar-system) i filen `system/extensions/yellow-system.ini`. Ett annat språk kan definieras i [sidinställningarna](#inställningar-page) högst upp på varje sida, till exempel `Language: sv`.
 
-Om du will skapa en flerspråkig webbplats aktiverar du flerspråkigt läget. Öppna filen `system/extensions/yellow-system.ini` och ändra `CoreMultiLanguageMode: 1`. Skapa en ny innehållsmapp för varje språk och flytta de befintliga innehållsmapparna inuti. Till exempel `content/1-en/1-home`, `content/2-de/1-home` och `content/3-sv/1-home`. Du kan också skapa en extra mapp `content/default/`, som är tom, sedan får du en startsida som upptäcker besökarens språk.
+Om du will skapa en flerspråkig webbplats aktiverar du flerspråkigt läget. Öppna filen `system/extensions/yellow-system.ini` och ändra `CoreMultiLanguageMode: 1`. Skapa en ny innehållsmapp för varje språk och flytta de befintliga innehållsmapparna inuti. Till exempel `content/1-en/1-home`, `content/2-de/1-home` och `content/3-sv/1-home`. Du kan också skapa en extra mapp `content/default`, som är tom, sedan får du en startsida som upptäcker besökarens språk.
 
 ## Hur man anpassar HTML och CSS
 
